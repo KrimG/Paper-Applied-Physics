@@ -1,0 +1,1568 @@
+%  LaTeX support: latex@mdpi.com 
+%  For support, please attach all files needed for compiling as well as the log file, and specify your operating system, LaTeX version, and LaTeX editor.
+
+%=================================================================
+\documentclass[journal,article,submit,moreauthors]{Definitions/mdpi}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[indonesian]{babel}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+
+\usepackage{listings}
+\usepackage{xcolor}
+
+\lstdefinestyle{pythonstyle}{
+    language=Python,
+    basicstyle=\ttfamily\scriptsize,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    stepnumber=1,
+    numbersep=8pt,
+    backgroundcolor=\color{gray!5},
+    frame=single,
+    breaklines=true,
+    showstringspaces=false,
+    tabsize=4,
+    captionpos=b
+}
+
+\lstset{style=pythonstyle}
+%\documentclass[journal,article,submit,moreauthors,unicode]{Definitions/mdpi} % For some letters Palatino lacks
+%\documentclass[preprints,article,submit,moreauthors]{Definitions/mdpi} 
+%\documentclass[preprints,article,submit,moreauthors,unicode]{Definitions/mdpi} 
+% For posting an early version of this manuscript as a preprint, you may use "preprints" as the journal. Changing "submit" to "accept" before posting will remove line numbers.
+
+%--------------------
+% Class Options:
+%--------------------
+%----------
+% journal
+%----------
+% Choose between the following MDPI journals:
+
+% Below journals will use APA reference format:
+% admsci, aieduc, behavsci, businesses, catalogs, commodities, econometrics, economies, education, ejihpe, famsci, fclam, games, humans, ijcs, ijfs, investment, jintelligence, joi, journalmedia, jrfm, jsam, languages, opermanag, peacestud, pmh, psycholint, publications, sbf, sciedu, tourismhosp, xmanagement, youth
+
+% Below journals will use Chicago reference format:
+% arts, genealogy, govpol, histories, humanities, laws, literature, religions, risks, socsci
+
+% Below journals will use ACS reference format:
+% aam, aamr, aapm, acbr, accountaudit, acn, acoustics, actuators, addictions, addictprev, adhesives, adolescents, aee, aep, aerobiology, aeronautics, aerospace, agriculture, agriengineering, agrochemicals, agronomy, ai, aiaerosp, aiagents, aibiol, aichem, aieng, aimater, aimed, aipa, air, aisens, aisoc, aiua, algorithms, allergies, alloys, amh, analog, analytica, analytics, anatomia, anesthres, animals, antibiotics, antibodies, antioxidants, applbiosci, appliedchem, appliedmath, appliedphys, applmech, applmicrobiol, applnano, applsci, aps, aquacj, archaeolstud, architecture, arm, arthropoda, asc, asd, asi, astronautics, astronomy, atmosphere, atoms, audiolres, automation, axioms, bacteria, batteries, bcrc, bdcc, beverages, bioactives, biochem, bioengineering, biologics, biology, biomass, biomechanics, biomed, biomedicines, biomedinformatics, biomimetics, biomolecules, biophysica, bioresourbioprod, biosensors, biosphere, biotech, birds, blockchains, bloods, blsf, brainsci, breath, bse, buildings, cancers, carbon, cardio, cardiogenetics, cardiovascmed, catalysts, cdr, cells, ceramics, challenges, chemeco, chemengineering, chemistry, chemosensors, chemproc, children, chips, cimb, civileng, cleantechnol, climate, clinbioenerg, clinpract, clockssleep, cmd, cmtr, coasts, coatings, colloids, colorants, complexities, complications, compounds, computation, computers, condensedmatter, conservation, constrmater, cosmetics, covid, crops, cryo, cryptography, crystals, csmf, ctn, culture, curroncol, cyber, dairy, data, ddc, dentistry, dermato, dermatopathology, designs, devices, dgg, dhi, diabetology, diagnostics, dietetics, digital, disabilities, diseases, diversity, dna, drones, drugreact, drylandsci, dynamics, earth, ebj, ece, ecm, eco-environsci, ecologies, edm, eesp, electricity, electrochem, electronicmat, electronics, embodiedintell, encyclopedia, endocrines, energies, eng, engproc, entomology, entropy, environments, environremediat, enzymology, epidemiologia, epigenomes, epilepsy, esa, est, fermentation, fibers, fintech, fire, fishes, fluids, foodeng, foods, forecasting, forensicsci, forests, fossstud, foundations, fractalfract, freshwater, fuels, future, futureinternet, futurepharmacol, futurephys, futuretransp, galaxies, gases, gastroent, gastrointestdisord, gastronomy, gels, genes, geochem, geographies, geohazards, geomatics, geometry, geosciences, geotechnics, geriatrics, germs, glacies, grainsci, grasses, green, greenhealth, gucdd, gynecolcancer, hardware, hazardousmatters, healthcare, healthcmater, hearts, hemato, hematolrep, hep, heritage, higheredu, highthroughput, hls, horticulturae, hospitals, humanoids, hydrobiology, hydrogen, hydrology, hydrometeorology, hydropower, hygiene, idhm, idr, iic, ijem, ijerph, ijgi, ijmd, ijms, ijns, ijom, ijp, ijpb, ijt, ijtm, ijtpp, ijtst, ime, immuno, industries, inflammj, informatics, information, infrastructures, inorganics, insects, instruments, inventions, iot, iron, j, jaestheticmed, jal, japma, jcdd, jcm, jcp, jcrm, jcs, jcto, jdad, jdb, jdcp, jdream, jemr, jeta, jfb, jfmk, jfth, jgbg, jgg, jimaging, jissn, jlpea, jmahp, jmmp, jmms, jmp, jmse, jne, jnt, jof, joitmc, joma, jop, joptm, jor, jox, jpbi, jphytomed, jpm, jsan, jtaer, jvd, jzbg, kidneydial, kinasesphosphatases, knowledge, labmed, laboratories, lam, land, langtechnol, lasers, legumes, life, lights, limnolrev, lipidology, liquids, livers, logics, logistics, lubricants, lymphatics, machines, macromol, magnetism, magnetochemistry, make, marinedrugs, maritime, materials, materproc, mathematics, mca, mcb, measurements, meb, medicina, medicines, medsci, membranes, merits, metabolites, metals, metamaterialsadv, meteorology, methane, metrics, metrology, micro, microarrays, microbiolres, microchem, microelectronics, micromachines, microorganisms, microplastics, microwave, minerals, mining, mmphys, modelling, molbank, molecules, mollusca, mps, msf, mti, multimedia, muscles, musculoskeletsci, mutation, nanoenergyadv, nanomanufacturing, nanomaterials, ncrna, ndt, network, neuroglia, neuroimaging, neurolint, neurosci, nitrogen, numbertheory, nursrep, nutraceuticals, nutrients, obesities, occuphealth, oceans, ohbm, onco, optics, optoelectronics, oral, organics, organoids, osteology, oxygen, pandemics, parasites, parasitologia, particles, pathogens, pathophysiology, pediatrrep, pets, pharmaceuticals, pharmaceutics, pharmacoepidemiology, pharmacy, phc, philosophies, photochem, photonics, photovoltaics, phycology, physchem, physics, physiologia, pjm, plants, plasma, platforms, pnr, pollutants, polymers, polysaccharides, populations, poultry, powders, ppi, precision, precisoncol, prevhealthc, proceedings, processes, prosthesis, proteomes, psf, psychiatryint, psychoactives, purification, quantumrep, quaternary, qubs, radiation, rareearths, rdt, reactions, realestate, receptors, recycling, regeneration, remotesensing, reports, reprodmed, resources, rheumato, rjpm, robotics, rsee, ruminants, safety, sanpp, sca, sci, scipharm, sclerosis, seeds, sensors, senssyst, separations, sexes, sgf, shi, signals, sinusitis, siuj, skins, smartcities, smartfish, smartgrids, sna, societies, software, soilsystems, solar, solids, spectroscj, sports, standards, stats, std, sti, stomatology, stratsediment, stresses, strokerep, superintelligence, surfaces, surgeries, susagric, suschem, susenvmgmt, sustainability, sustainfoods, sustainpackag, symmetry, synbio, systems, tae, targets, taxonomy, technologies, telecom, test, textiles, thalassrep, therapeutics, thermo, timespace, tomography, totalenviron, toxics, toxins, tph, transplantology, transportation, traumacare, traumas, treeres, tri, tropicalmed, universe, urbansci, uro, vaccines, vehicles, veinslymphat, venereology, vetsci, vibration, virtualworlds, viruses, vision, vsd, waste, water, welding, wem, wetlres, wevj, wild, wind, winestud, women, world, xscience, zoonoticdis, zoos
+
+%---------
+% article
+%---------
+% The default type of manuscript is "article", but can be replaced by: 
+% abstract, addendum, article, benchmark, book, bookreview, briefcommunication, briefreport, casereport, changes, clinicopathologicalchallenge, comment, commentary, communication, conceptpaper, conferenceproceedings, correction, conferencereport, creative, datadescriptor, discussion, entry, expressionofconcern, extendedabstract, editorial, essay, erratum, fieldguide, hypothesis, interestingimages, letter, meetingreport, monograph, newbookreceived, obituary, opinion, proceedingpaper, projectreport, reply, retraction, review, perspective, protocol, shortnote, studyprotocol, supfile, systematicreview, technicalnote, viewpoint, guidelines, registeredreport, tutorial, giantsinurology, urologyaroundtheworld, patentsummary
+
+% supfile = supplementary materials
+
+%----------
+% submit
+%----------
+% The class option "submit" will be changed to "accept" by the Editorial Office when the paper is accepted. This will only make changes to the frontpage (e.g., the logo of the journal will get visible), the headings, and the copyright information. Also, line numbering will be removed. Journal info and pagination for accepted papers will also be assigned by the Editorial Office.
+
+%------------------
+% moreauthors
+%------------------
+% If there is only one author the class option oneauthor should be used. Otherwise use the class option moreauthors.
+
+%=================================================================
+% MDPI internal commands - do not modify
+\firstpage{1} 
+\makeatletter 
+\setcounter{page}{\@firstpage} 
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+%\externaleditor{Firstname Lastname} % More than 1 editor, please add `` and '' before the last editor name
+\datereceived{ } 
+\daterevised{ } % Comment out if no revised date
+\dateaccepted{ } 
+\datepublished{ } 
+%\datecorrected{} % For corrected papers: "Corrected: XXX" date in the original paper.
+%\dateretracted{} % For retracted papers: "Retracted: XXX" date in the original paper.
+%\doinum{} % Used for some special journals, like molbank
+%\pdfoutput=1 % Uncommented for upload to arXiv.org
+%\CorrStatement{yes}  % For updates
+%\longauthorlist{yes} % For many authors that exceed the left citation part
+%\IsAssociation{yes} % For association journals
+
+%=================================================================
+% Add packages and commands here. The following packages are loaded in our class file: fontenc, inputenc, calc, indentfirst, fancyhdr, graphicx, epstopdf, lastpage, ifthen, float, amsmath, amssymb, lineno, setspace, enumitem, mathpazo, booktabs, titlesec, etoolbox, tabto, xcolor, colortbl, soul, multirow, microtype, tikz, totcount, changepage, attrib, upgreek, array, tabularx, pbox, ragged2e, tocloft, marginnote, marginfix, enotez, amsthm, natbib, hyperref, cleveref, scrextend, url, geometry, newfloat, caption, draftwatermark, seqsplit
+% cleveref: load \crefname definitions after \begin{document}
+
+%=================================================================
+% Please use the following mathematics environments: Theorem, Lemma, Corollary, Proposition, Characterization, Property, Problem, Example, ExamplesandDefinitions, Hypothesis, Remark, Definition, Notation, Assumption
+%% For proofs, please use the proof environment (the amsthm package is loaded by the MDPI class).
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\Title{Mitigasi Beban Yang Berlebih Sesaat pada Konveyor Rantai Pertambangan melalui Penerapan Sistem Penggerak dengan Planetary Gear Adaptif}
+
+% Author Orchid ID: enter ID or remove command
+\newcommand{\orcidauthorA}{0000-0000-0000-000X} % Add \orcidA{} behind the author's name
+%\newcommand{\orcidauthorB}{0000-0000-0000-000X} % Add \orcidB{} behind the author's name
+
+% Authors, for the paper (add full first names)
+\Author{Abdul Karim Ramadhan \textsuperscript{1}\orcidA{}, Muhammad Hilmi Lastname \textsuperscript{2} and Ahmad Radhy \textsuperscript{2,}*}
+
+%\longauthorlist{yes}
+
+% MDPI internal command: Authors, for metadata in PDF
+\AuthorNames{Firstname Lastname, Firstname Lastname and Firstname Lastname}
+
+%\longauthorlist{yes}
+
+% Affiliations / Addresses (Add [1] after \address if there is only one affiliation.)
+\address{%
+\textsuperscript{1} \quad Affiliation 1; e-mail@e-mail.com\\
+\textsuperscript{2} \quad Affiliation 2; e-mail@e-mail.com}
+
+% Contact information of the corresponding author
+\corres{Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple corresponding authors, add author initials) +xx-xxxx-xxx-xxxx (F.L.)}
+
+% Current address and/or shared authorship
+%\firstnote{Current address: Affiliation.}  
+% Current address should not be the same as any items in the Affiliation section.
+
+%\secondnote{These authors contributed equally to this work.}
+% The commands \thirdnote{} till \eighthnote{} are available for further notes.
+
+%\simplesumm{} % Simple summary
+
+%\conference{} % An extended version of a conference paper
+
+% Abstract (Do not insert blank lines, i.e. \\) 
+\abstract{Konveyor rantai merupakan salah satu peralatan penting dalam industri pertambangan yang digunakan untuk mengangkut material secara berkelanjutan, khususnya pada kegiatan pertambangan bawah tanah. Dalam pengoperasiannya, perubahan beban material dan peningkatan tahanan secara tiba-tiba dapat menimbulkan kondisi beban lebih transien pada sistem penggerak. Kondisi tersebut berpotensi menyebabkan lonjakan torsi, peningkatan tegangan rantai, ketidakmerataan distribusi beban pada roda gigi, serta mempercepat kerusakan komponen transmisi. Penelitian ini mengusulkan penerapan sistem penggerak berbasis roda gigi planet adaptif yang dikombinasikan dengan pembatas torsi mekanis dan kendali motor untuk memitigasi beban lebih selama pengoperasian konveyor. Pemodelan matematis dan simulasi akan dilakukan menggunakan MATLAB/Simulink dengan mempertimbangkan dinamika motor listrik, transmisi roda gigi planet dua tingkat, mekanisme sproket dan rantai, serta variasi tahanan material. Pengujian simulasi direncanakan dalam beberapa kondisi, meliputi operasi normal, penyalaan dengan beban penuh, perubahan beban material, dan pembebanan kejut secara tiba-tiba. Kinerja sistem akan dievaluasi berdasarkan torsi maksimum, tegangan rantai, kestabilan kecepatan putar, distribusi beban roda gigi planet, dan konsumsi energi. Hasil penelitian diharapkan dapat memberikan gambaran mengenai efektivitas integrasi transmisi roda gigi planet dan sistem kendali adaptif dalam mengurangi beban mekanis transien serta meningkatkan keandalan operasional konveyor rantai pertambangan.}
+
+% Keywords
+\keyword{Konveyor rantai pertambangan, beban lebih transien, roda gigi planet, kendali torsi adaptif, distribusi beban mekanis, proteksi beban lebih, simulasi dinamis.)} 
+
+% The fields PACS, MSC, and JEL may be left empty or commented out if not applicable
+%\PACS{J0101}
+%\MSC{}
+%\JEL{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Diversity
+%\LSID{\url{http://}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Applied Sciences
+%\featuredapplication{Authors are encouraged to provide a concise description of the specific application or a potential application of the work. This section is not mandatory.}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Data
+%\dataset{DOI number or link to the deposited data set if the data set is published separately. If the data set shall be published as a supplement to this paper, this field will be filled by the journal editors. In this case, please submit the data set as a supplement.}
+%\datasetlicense{License under which the data set is made available (CC0, CC-BY, CC-BY-SA, CC-BY-NC, etc.)}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal BioTech, Fishes, Neuroimaging and Toxins
+%\keycontribution{The breakthroughs or highlights of the manuscript. Authors can write one or two sentences to describe the most important part of the paper.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Encyclopedia
+%\encyclopediadef{For entry manuscripts only: please provide a brief overview of the entry title instead of an abstract.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Different journals have different requirements. Please check the specific journal guidelines in the "Instructions for Authors" on the journal's official website.
+%\addhighlights{%
+%This is an optional section, the goal of which is to increase the discoverability and readability of the article via search engines and other scholars. Highlights should not be a copy of the abstract, but a simple overview allowing the reader to quickly and simply find out what the article is about and what can be cited from it. Each of these parts should be up to 2~bullet points.
+%\minisec{What are the main findings?}
+% \begin{itemize}[nosep]
+% \item First bullet.
+% \item Second bullet.
+% \end{itemize}
+%\minisec{What are the implications of the main findings?}
+% \begin{itemize}[nosep]
+% \item First bullet.
+% \item Second bullet.
+% \end{itemize}
+%}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Pendahuluan}
+\subsection{Latar Belakang}
+
+Konveyor rantai (scraper chain conveyor) merupakan salah satu peralatan penting dalam industri pertambangan, khususnya pada kegiatan pengangkutan material di area penambangan bawah tanah. Peralatan ini menggunakan rantai yang dilengkapi dengan scraper untuk memindahkan material secara kontinu sepanjang lintasan konveyor. Dalam pengoperasiannya, sistem penggerak harus mampu menghasilkan torsi yang cukup untuk menggerakkan rantai beserta material yang diangkut. Kebutuhan tersebut tidak selalu konstan karena dipengaruhi oleh jumlah dan distribusi material, kondisi lintasan, serta hambatan mekanis yang terjadi selama proses pengangkutan.
+
+Salah satu permasalahan yang perlu diperhatikan pada konveyor rantai adalah perubahan beban secara tiba-tiba atau beban lebih transien. Kondisi ini dapat terjadi ketika material dalam jumlah besar masuk ke dalam konveyor, terjadi penumpukan material, atau terdapat hambatan pada pergerakan rantai. Perubahan beban tersebut dapat menyebabkan lonjakan torsi pada sistem penggerak dan peningkatan tegangan mekanis pada rantai. Selain memengaruhi kestabilan kecepatan, kondisi ini juga dapat meningkatkan gaya yang diterima oleh komponen transmisi. Apabila terjadi berulang kali, pembebanan dinamis berpotensi mempercepat keausan dan mengurangi keandalan sistem.
+
+Permasalahan tersebut telah menjadi perhatian dalam beberapa penelitian mengenai dinamika konveyor rantai pertambangan. Jiang et al. (2022), melalui penelitian mengenai karakteristik dinamis sistem penggerak rantai pada berbagai kondisi kerja, menunjukkan bahwa perubahan kecepatan, kondisi lintasan, dan beban dapat memengaruhi respons dinamis rantai. Penelitian Jiang et al. (2024) secara khusus membahas pengaruh benturan material batu bara terhadap dinamika sistem penggerak konveyor scraper menggunakan pendekatan simulasi gabungan ADAMS dan EDEM. Hasil penelitian tersebut memperlihatkan bahwa kondisi benturan material dapat memengaruhi percepatan scraper dan putaran sproket. Sementara itu, Wang et al. (2017) mengembangkan pengujian tegangan dinamis dan sistem kendali terkoordinasi pada konveyor scraper untuk mengamati serta mengendalikan kondisi tegangan rantai ketika beroperasi dengan beban berat.
+
+Penelitian mengenai pengendalian tegangan rantai juga telah berkembang. Salah satunya dilakukan melalui pendekatan kendali adaptif untuk menghadapi perubahan kekakuan dan beban acak pada sistem transmisi rantai. Studi yang dipublikasikan dalam IEEE Transactions on Industrial Electronics pada tahun 2022 dengan judul Modeling and Adaptive Tension Control of Chain Transmission System With Variable Stiffness and Random Load membahas pemodelan dan pengendalian tegangan rantai pada kondisi beban yang berubah-ubah. Penelitian tersebut menunjukkan bahwa perubahan beban dan kekakuan menjadi faktor penting dalam pengendalian sistem transmisi konveyor. Dengan demikian, permasalahan konveyor rantai tidak hanya berkaitan dengan kemampuan mekanis komponen, tetapi juga dengan kemampuan sistem penggerak dalam merespons perubahan kondisi operasi.
+
+Dari sisi transmisi, roda gigi planet (planetary gearbox) merupakan salah satu alternatif yang menarik untuk sistem penggerak dengan kebutuhan torsi tinggi dan ruang pemasangan yang terbatas. Transmisi ini terdiri atas sun gear, planet gear, ring gear, dan planet carrier. Susunan tersebut memungkinkan daya diteruskan melalui beberapa planet gear sehingga menghasilkan kepadatan torsi yang tinggi dalam ukuran relatif kompak. Karakteristik ini sesuai dengan kebutuhan sistem penggerak industri yang memerlukan reduksi kecepatan dan peningkatan torsi pada ruang pemasangan yang terbatas.
+
+Meskipun demikian, pembagian beban pada roda gigi planet tidak selalu berlangsung secara merata. Perbedaan toleransi manufaktur, kesalahan pemasangan, kekakuan poros, bantalan, dan rumah gearbox dapat menyebabkan sebagian planet gear menerima beban lebih besar dibandingkan planet lainnya. Pedrero et al. (2022) membahas pengaruh kekakuan meshing terhadap distribusi beban antarplanet dan menunjukkan bahwa perubahan kekakuan kontak dapat memengaruhi ketidakmerataan pembebanan. Götz et al. (2022) melalui pengujian eksperimental juga menunjukkan bahwa distribusi beban dinamis dipengaruhi oleh karakteristik mekanis komponen serta kondisi operasi. Penelitian-penelitian tersebut memperlihatkan bahwa evaluasi planetary gearbox perlu mempertimbangkan distribusi beban internal, bukan hanya rasio reduksi dan torsi keluaran.
+
+Perkembangan penelitian tersebut menunjukkan bahwa kajian mengenai konveyor rantai, dinamika roda gigi planet, dan pengendalian motor telah dilakukan melalui pendekatan yang berbeda. Penelitian konveyor banyak membahas dinamika rantai, tegangan, dan pengaruh benturan material. Penelitian roda gigi planet lebih banyak berfokus pada distribusi beban, kekakuan meshing, kesalahan pemasangan, serta respons dinamis transmisi. Sementara itu, penelitian pengendalian motor induksi telah mengembangkan metode pengaturan kecepatan dan torsi untuk meningkatkan respons sistem ketika terjadi perubahan beban.
+
+Salah satu pendekatan pengendalian yang relevan adalah gain scheduling pada pengendali PID. Ferdiansyah et al. (2016) mengembangkan Fuzzy Gain Scheduling PID untuk pengaturan kecepatan motor induksi tiga fase berbasis Indirect Field-Oriented Control. Penelitian tersebut mengevaluasi respons transien melalui parameter seperti waktu naik, overshoot, undershoot, dan waktu tunak. Hasil kajian ini dapat menjadi salah satu dasar dalam mengembangkan pengendali motor yang mampu menyesuaikan parameter gain terhadap kondisi operasi. Namun, penerapan metode tersebut pada motor induksi dalam sistem penggerak konveyor dengan transmisi roda gigi planet dan pembebanan rantai yang berubah-ubah masih memerlukan kajian lebih lanjut.
+
+Berdasarkan kajian literatur tersebut, terdapat beberapa aspek yang menjadi perhatian dalam penelitian ini. Pertama, dinamika konveyor rantai dan perubahan beban material telah banyak dikaji, tetapi pengaruh perubahan torsi tersebut terhadap distribusi beban pada masing-masing planet gear perlu dievaluasi dalam konteks sistem penggerak konveyor. Kedua, kajian distribusi beban planetary gearbox telah membahas pengaruh kekakuan meshing dan ketidaksempurnaan komponen, tetapi hubungan antara respons transien sistem penggerak konveyor dan pembebanan internal gearbox perlu dianalisis secara terpadu. Ketiga, pengendalian adaptif pada motor induksi maupun sistem tegangan rantai telah dikembangkan, tetapi efektivitasnya ketika dikombinasikan dengan pembatas torsi mekanis dan model dinamis planetary gearbox dalam satu sistem penggerak masih perlu dievaluasi.
+
+Dengan demikian, kesenjangan penelitian (research gap) yang menjadi dasar penelitian ini terletak pada kebutuhan untuk mengintegrasikan analisis dinamika konveyor rantai, distribusi beban roda gigi planet, proteksi torsi mekanis, dan kendali motor adaptif dalam satu model simulasi. Fokusnya bukan sekadar menerapkan masing-masing teknologi, melainkan mengevaluasi hubungan di antara keempat aspek tersebut ketika sistem menghadapi pembebanan transien. Secara khusus, penelitian ini akan mengamati apakah pengendali motor berbasis gain scheduling dan pembatas torsi mekanis dapat mengurangi lonjakan torsi serta tegangan rantai tanpa menimbulkan ketidakmerataan beban yang berlebihan pada roda gigi planet.
+
+Motivasi penelitian ini berasal dari kebutuhan untuk mengembangkan sistem penggerak konveyor yang tidak hanya mampu menghasilkan torsi besar, tetapi juga memiliki respons yang baik ketika menghadapi perubahan beban. Penggunaan gearbox dengan kapasitas torsi tinggi saja belum cukup untuk menjamin kestabilan sistem apabila lonjakan beban dan distribusi gaya pada komponen transmisi tidak diperhitungkan. Oleh karena itu, diperlukan pendekatan yang menggabungkan analisis mekanis dan pengendalian motor agar kinerja sistem dapat dievaluasi secara menyeluruh. Pendekatan simulasi juga dipilih karena memungkinkan berbagai kondisi pembebanan diuji secara terkontrol sebelum dilakukan pengembangan atau pengujian pada peralatan fisik.
+
+Penelitian ini menggunakan motor induksi tiga fase dengan pengaturan kecepatan melalui Variable Frequency Drive (VFD). Sistem kendali yang dikembangkan menggunakan Adaptive PID berbasis gain scheduling, yaitu penyesuaian nilai gain proporsional, integral, dan derivatif berdasarkan kondisi operasi. Transmisi menggunakan roda gigi planet dua tingkat yang dianalisis melalui model hybrid, dengan menggabungkan model dinamika sistem dan analisis multibody pada komponen individual. Selain itu, mechanical torque limiter ditempatkan pada jalur transmisi untuk membatasi torsi yang diteruskan ketika terjadi pembebanan berlebih.
+
+Pemodelan dan simulasi dilakukan menggunakan MATLAB/Simulink dengan beberapa skenario pengujian, meliputi kondisi operasi normal, penyalaan dengan beban penuh, perubahan beban material, dan pembebanan kejut. Kinerja sistem dievaluasi berdasarkan torsi puncak, tegangan rantai, kestabilan kecepatan motor, distribusi beban planet gear, waktu pemulihan, serta konsumsi energi. Hasilnya dibandingkan antara sistem penggerak konvensional, sistem yang menggunakan planetary gearbox dan pembatas torsi, serta sistem terintegrasi yang dilengkapi kendali motor adaptif.
+
+Melalui penelitian ini, diharapkan diperoleh gambaran mengenai pengaruh integrasi sistem transmisi roda gigi planet, pembatas torsi mekanis, dan kendali adaptif terhadap respons dinamis konveyor rantai pertambangan. Hasil penelitian diharapkan dapat menjadi dasar pengembangan sistem penggerak yang lebih mampu menghadapi perubahan beban transien serta memberikan pertimbangan teknis dalam meningkatkan keandalan operasional peralatan pertambangan.
+
+\subsection{Identifikasi Masalah}
+
+Berdasarkan latar belakang yang telah diuraikan, permasalahan yang menjadi dasar penelitian ini meliputi:
+
+1. Perubahan tahanan material pada konveyor rantai dapat menimbulkan beban lebih transien yang memengaruhi kinerja sistem penggerak.
+2. Lonjakan torsi selama proses penyalaan dan pembebanan kejut dapat meningkatkan tegangan mekanis pada rantai dan komponen transmisi.
+3. Distribusi beban yang tidak merata pada roda gigi planet dapat menyebabkan peningkatan beban lokal pada komponen tertentu.
+4. Sistem transmisi konvensional belum tentu mampu memberikan respons optimal terhadap perubahan beban yang terjadi secara dinamis.
+5. Diperlukan integrasi antara transmisi roda gigi planet, pembatas torsi mekanis, dan kendali motor adaptif untuk meningkatkan kemampuan sistem dalam menghadapi kondisi pembebanan transien.
+
+\subsection{Rumusan Masalah}
+
+Berdasarkan identifikasi masalah tersebut, rumusan masalah dalam penelitian ini adalah:
+
+1. Bagaimana karakteristik dinamis sistem penggerak konveyor rantai pertambangan ketika mengalami perubahan beban dan pembebanan kejut?
+2. Bagaimana pengaruh penggunaan roda gigi planet dua tingkat terhadap karakteristik torsi, kecepatan putar, dan distribusi beban pada sistem transmisi?
+3. Bagaimana pengaruh pembatas torsi mekanis terhadap lonjakan torsi selama kondisi pembebanan berlebih?
+4. Bagaimana penerapan kendali motor adaptif dalam mempertahankan kestabilan operasi ketika terjadi perubahan tahanan material?
+5. Seberapa efektif integrasi roda gigi planet, pembatas torsi mekanis, dan kendali adaptif dalam mengurangi beban lebih transien dibandingkan konfigurasi sistem penggerak lainnya?
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Dasar Penelitian}
+\subsection{Konveyor Rantai Di Industri Pertambangan}
+
+Konveyor rantai (scraper chain conveyor) merupakan sistem pengangkutan material yang banyak digunakan dalam kegiatan pertambangan, terutama pada penambangan batu bara bawah tanah. Sistem ini menggunakan rantai yang dilengkapi dengan scraper untuk mendorong material sepanjang lintasan konveyor. Penggeraknya umumnya ditempatkan pada bagian kepala konveyor dan dihubungkan dengan sproket sebagai penerus tenaga mekanis ke rantai.
+
+Dalam pengoperasiannya, konveyor rantai menghadapi kondisi pembebanan yang berubah-ubah. Jumlah material yang diangkut, distribusi material sepanjang lintasan, kondisi permukaan lintasan, serta hambatan mekanis dapat memengaruhi kebutuhan gaya penggerak. Perubahan tersebut menyebabkan sistem tidak selalu bekerja pada kondisi beban yang konstan.
+
+Lu et al. (2023) menjelaskan bahwa sistem penggerak konveyor scraper memiliki karakteristik getaran longitudinal dan torsional yang saling berhubungan. Perubahan beban material dapat memengaruhi respons dinamis rantai dan komponen penggeraknya. Penelitian Jiang et al. (2022) juga menunjukkan bahwa perubahan kondisi kerja dan distribusi material berpengaruh terhadap karakteristik dinamis sistem penggerak rantai.
+
+Oleh karena itu, perancangan sistem penggerak konveyor rantai perlu mempertimbangkan kemampuan transmisi dalam meneruskan daya, kestabilan kecepatan, serta ketahanan terhadap perubahan beban selama proses pengangkutan.
+
+\subsection{Karakteristik Pembebanan Berlebihan Sementara pada Konveyor}
+
+Pembebanan berlebihan sementara merupakan kondisi ketika gaya atau torsi pada suatu sistem mekanis berubah dalam waktu relatif singkat. Pada konveyor rantai pertambangan, kondisi ini dapat terjadi akibat penyalaan sistem dengan material yang sudah berada di atas konveyor, perubahan jumlah material, penumpukan material, maupun hambatan mendadak pada rantai.
+
+Berbeda dengan pembebanan statis, pembebanan transien menghasilkan respons dinamis yang melibatkan percepatan, perlambatan, getaran, dan perubahan gaya pada komponen transmisi.
+
+Salah satu kondisi yang perlu diperhatikan adalah penyalaan konveyor dalam keadaan berbeban. Ketika motor mulai berputar, sistem harus mengatasi momen inersia komponen penggerak serta tahanan mekanis akibat material yang diangkut. Kondisi tersebut dapat menyebabkan kebutuhan torsi awal yang lebih besar dibandingkan kondisi operasi normal.
+
+Secara umum, hubungan antara torsi bersih dan percepatan sudut dapat dinyatakan sebagai:
+
+\begin{equation}
+    T_{\text{net}} = J_{\text{eq}} \, \frac{d\omega}{dt}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $T_{\text{net}}$ adalah torsi bersih sistem (Nm).
+    \item $J_{\text{eq}}$ adalah momen inersia ekuivalen (kg$\cdot$m$^2$).
+    \item $\omega$ adalah kecepatan sudut (rad/s).
+    \item $\frac{d\omega}{dt}$ adalah percepatan sudut (rad/s$^2$).
+\end{itemize}
+
+Persamaan diatas menunjukkan bahwa perubahan kecepatan sudut dipengaruhi oleh torsi bersih dan momen inersia sistem. Ketika tahanan mekanis meningkat secara tiba-tiba, selisih antara torsi penggerak dan torsi beban akan berubah sehingga memengaruhi respons putaran sistem.
+
+Pada konveyor rantai, perubahan pembebanan juga dapat menyebabkan perubahan tegangan rantai. Model Kelvin–Voigt dapat digunakan untuk menggambarkan hubungan antara kekakuan elastis dan redaman viskos pada segmen rantai.
+
+\begin{equation}
+    F = k \, \Delta x + c \, \Delta v
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $F$ adalah gaya pada rantai (N).
+    \item $k$ adalah kekakuan ekuivalen (N/m).
+    \item $\Delta x$ adalah perubahan panjang (m).
+    \item $c$ adalah koefisien redaman (N$\cdot$s/m).
+    \item $\Delta v$ adalah kecepatan relatif antarelemen rantai (m/s).
+\end{itemize}
+
+Model tersebut dapat digunakan sebagai pendekatan awal untuk menganalisis perubahan tegangan rantai akibat pembebanan dinamis.
+
+\subsection{Sistem Penggerak Konveyor}
+
+Sistem penggerak merupakan bagian yang berfungsi menghasilkan dan meneruskan daya mekanis untuk menggerakkan rantai konveyor. Secara umum, sistem ini terdiri atas motor listrik, sistem transmisi, kopling, sproket penggerak, dan mekanisme rantai.
+
+Motor listrik menghasilkan energi mekanis dalam bentuk putaran. Energi tersebut kemudian diteruskan melalui gearbox untuk memperoleh kecepatan dan torsi yang sesuai dengan kebutuhan konveyor.
+
+Pada penelitian ini, sistem penggerak menggunakan motor induksi tiga fase yang dikombinasikan dengan Variable Frequency Drive (VFD). Transmisi menggunakan roda gigi planet dua tingkat, sedangkan pembatas torsi mekanis ditempatkan pada jalur transmisi sebelum sproket penggerak.
+
+Pemilihan konfigurasi tersebut didasarkan pada kebutuhan sistem untuk menghasilkan torsi yang memadai pada kecepatan rendah serta memiliki kemampuan menghadapi perubahan beban selama pengoperasian.
+
+\subsection{Motor Induksi Tiga Fase Dan Variable Frequency Drive}
+
+Motor induksi tiga fase merupakan mesin listrik yang mengubah energi listrik menjadi energi mekanis melalui interaksi medan magnet stator dan arus yang terinduksi pada rotor.
+
+Motor jenis ini banyak digunakan dalam aplikasi industri karena konstruksinya relatif sederhana, memiliki ketahanan operasional yang baik, serta sesuai untuk penggerak mesin dengan kebutuhan daya yang beragam.
+
+Kecepatan sinkron motor induksi ditentukan oleh frekuensi sumber dan jumlah kutub motor:
+
+\begin{equation}
+    n_s = \frac{120 f}{P}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $n_s$ adalah kecepatan sinkron (rpm).
+    \item $f$ adalah frekuensi sumber listrik (Hz).
+    \item $P$ adalah jumlah kutub motor.
+\end{itemize}
+
+Kecepatan aktual rotor lebih rendah daripada kecepatan sinkron akibat adanya slip. Hubungan antara kecepatan rotor dan kecepatan sinkron dapat dinyatakan melalui:
+
+\begin{equation}
+    s = \frac{n_s - n_r}{n_s}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $s$ adalah slip motor (tanpa satuan).
+    \item $n_s$ adalah kecepatan sinkron (rpm).
+    \item $n_r$ adalah kecepatan rotor (rpm).
+\end{itemize}
+
+Dalam penelitian ini, pengaturan kecepatan motor dilakukan menggunakan Variable Frequency Drive. VFD mengatur frekuensi dan tegangan yang diberikan kepada motor sehingga kecepatan dapat disesuaikan dengan kebutuhan operasi.
+
+Untuk memperoleh respons torsi dan kecepatan yang lebih baik, penelitian ini menggunakan pendekatan Field-Oriented Control (FOC). Metode tersebut memisahkan pengaturan fluks dan torsi melalui transformasi komponen arus pada sumbu d dan q.
+
+Dengan pengaturan tersebut, motor induksi dapat memberikan respons yang lebih terkontrol ketika menerima perubahan beban mekanis.
+
+Muntashir et al. (2021) membahas karakteristik pengendalian vektor motor induksi yang dikombinasikan dengan PID. Sementara itu, Ferdiansyah et al. (2016) mengembangkan pendekatan gain scheduling pada pengendali PID untuk pengaturan kecepatan motor induksi tiga fase.
+
+Kedua penelitian tersebut dapat menjadi dasar dalam menentukan metode pengendalian motor yang digunakan pada penelitian ini.
+
+\subsection{Sistem Transimisi Planetary Gearbox}
+
+Roda gigi planet (planetary gear) merupakan mekanisme transmisi yang terdiri atas sun gear, planet gear, ring gear, dan planet carrier. Sun gear berada di bagian tengah dan terhubung dengan satu atau beberapa planet gear. Planet gear berinteraksi dengan ring gear yang berada di bagian luar, sedangkan planet carrier menopang posisi poros planet gear.
+
+Salah satu konfigurasi yang umum digunakan adalah sun gear sebagai input, ring gear sebagai komponen tetap, dan planet carrier sebagai output.
+
+Konfigurasi tersebut memungkinkan pengurangan kecepatan putaran dan peningkatan torsi keluaran dalam susunan mekanis yang relatif kompak.
+
+Untuk konfigurasi tersebut, hubungan rasio reduksi dapat dinyatakan sebagai:
+
+\begin{equation}
+    i = 1 + \frac{N_r}{N_s}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $i$ adalah rasio reduksi.
+    \item $N_r$ adalah jumlah gigi ring gear.
+    \item $N_s$ adalah jumlah gigi sun gear.
+\end{itemize}
+
+Kecepatan keluaran ideal dapat ditentukan menggunakan:
+
+\begin{equation}
+    \omega_{\text{out}} = \frac{\omega_{\text{in}}}{i}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $\omega_{\text{out}}$ adalah kecepatan sudut keluaran (rad/s).
+    \item $\omega_{\text{in}}$ adalah kecepatan sudut masukan (rad/s).
+    \item $i$ adalah rasio reduksi.
+\end{itemize}
+
+Sedangkan torsi keluaran dengan memperhitungkan efisiensi transmisi dinyatakan sebagai:
+
+\begin{equation}
+    T_{\text{out}} = T_{\text{in}} \times i \times \eta
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $T_{\text{out}}$ adalah torsi keluaran (Nm).
+    \item $T_{\text{in}}$ adalah torsi masukan (Nm).
+    \item $i$ adalah rasio reduksi.
+    \item $\eta$ adalah efisiensi reduktor (tanpa satuan).
+\end{itemize}
+
+Salah satu karakteristik utama roda gigi planet adalah kemampuannya membagi beban melalui beberapa planet gear. Meskipun demikian, pembagian beban tersebut tidak selalu merata.
+
+Pedrero et al. (2022) menunjukkan bahwa kekakuan pasangan roda gigi dan posisi relatif proses meshing dapat memengaruhi distribusi beban antarplanet. Götz et al. (2022) juga menjelaskan bahwa kesalahan manufaktur, kondisi pemasangan, kekakuan poros, dan karakteristik operasi dapat menyebabkan perbedaan beban pada setiap planet gear.
+
+Dengan demikian, analisis roda gigi planet pada penelitian ini tidak hanya mempertimbangkan rasio reduksi dan torsi keluaran, tetapi juga distribusi beban pada masing-masing planet gear.
+
+\subsection{Dinamika dan Distribusi Beban Planetary Gearbox}
+
+Pada kondisi operasi dinamis, gaya yang diteruskan melalui pasangan roda gigi dapat berubah akibat variasi torsi masukan, kekakuan kontak, redaman, backlash, dan kesalahan transmisi.
+
+Salah satu parameter penting dalam analisis dinamis adalah kekakuan meshing atau kekakuan kontak antarpermukaan gigi.
+
+Gaya kontak dapat didekati menggunakan hubungan:
+
+\begin{equation}
+    F_m = k_m \, \delta + c_m \, \dot{\delta}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $F_m$ adalah gaya kontak roda gigi (N).
+    \item $k_m$ adalah kekakuan \textit{meshing} (N/m).
+    \item $c_m$ adalah redaman \textit{meshing} (N$\cdot$s/m).
+    \item $\delta$ adalah deformasi relatif pada kontak gigi (m).
+    \item $\dot{\delta}$ adalah kecepatan deformasi relatif (m/s).
+\end{itemize}
+
+Dalam kondisi yang lebih realistis, kekakuan meshing dapat berubah terhadap waktu karena perubahan posisi kontak gigi selama proses rotasi.
+
+Perubahan kekakuan tersebut dapat menghasilkan variasi gaya kontak dan memengaruhi karakteristik getaran sistem transmisi.
+
+Analisis distribusi beban dapat dilakukan dengan membandingkan gaya yang diterima masing-masing planet gear. Salah satu indikator yang dapat digunakan adalah faktor distribusi beban:
+
+\begin{equation}
+    K_{\gamma} = \frac{F_{\text{max}}}{F_{\text{average}}}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $K_{\gamma}$ adalah faktor distribusi beban antar \textit{planet gear} (tanpa satuan).
+    \item $F_{\text{max}}$ adalah gaya terbesar pada salah satu \textit{planet gear} (N).
+    \item $F_{\text{average}}$ adalah gaya rata-rata seluruh \textit{planet gear} (N).
+\end{itemize}
+
+Nilai Faktor Distribusi Beban Antar Planetary Gear yang semakin mendekati satu menunjukkan pembagian beban yang semakin merata.
+
+Penelitian Ryali dan Talbot (2021) mengembangkan model distribusi beban dinamis pada planetary gear set dengan mempertimbangkan interaksi kontak elastis dan variasi karakteristik sistem. Pedrero et al. (2024) juga melakukan simulasi dan validasi terhadap transmission error, kekakuan meshing, serta distribusi beban pada transmisi roda gigi planet.
+
+Kedua penelitian tersebut menjadi dasar untuk mengembangkan model gearbox hybrid yang menggabungkan dinamika sistem dan analisis komponen individual.
+
+\subsection{Pemodelan Hybrid untuk Planetary Gearbox}
+
+Pemodelan hybrid dalam penelitian ini merupakan penggabungan model dinamis berbasis parameter terkumpul dengan model multibody pada komponen roda gigi planet.
+
+Model dinamis berbasis parameter terkumpul digunakan untuk menggambarkan respons keseluruhan transmisi, seperti perubahan torsi, kecepatan sudut, momen inersia, kekakuan, dan redaman.
+
+Sementara itu, model multibody digunakan untuk menganalisis gerakan serta interaksi komponen individual, terutama sun gear, planet gear, ring gear, dan planet carrier.
+
+Pendekatan tersebut memungkinkan analisis dilakukan pada dua tingkat.
+
+Pertama, tingkat sistem untuk mengetahui karakteristik input-output gearbox ketika menerima perubahan pembebanan.
+
+Kedua, tingkat komponen untuk mengetahui distribusi gaya kontak, respons dinamis, dan kemungkinan terjadinya pembebanan tidak merata pada roda gigi planet.
+
+Abousleiman dan Velex (2006) mengembangkan pendekatan hybrid finite element dan lumped parameter untuk menganalisis karakteristik statis maupun dinamis sistem planetary gear. Pendekatan tersebut menunjukkan pentingnya mempertimbangkan deformasi komponen dan interaksi kontak dalam analisis transmisi roda gigi planet.
+
+Pada penelitian ini, model hybrid akan dikembangkan secara bertahap menggunakan Python dan TKinter, GNUplot, MATLAB dan Simulink, dengan dukungan Simscape untuk pemodelan fisik komponen mekanis.
+
+\subsection{Pembatas Torsi Mekanis}
+
+Pembatas torsi mekanis (mechanical torque limiter) merupakan perangkat proteksi yang digunakan untuk membatasi torsi yang diteruskan pada sistem transmisi ketika terjadi pembebanan berlebih.
+
+Perangkat ini dapat menggunakan prinsip gesekan, pegas, atau mekanisme pelepasan sambungan tertentu, bergantung pada jenis konstruksinya.
+
+Pada penelitian ini, pembatas torsi ditempatkan di antara gearbox dan sproket penggerak. Tujuannya adalah mengurangi torsi yang diteruskan ketika beban mencapai batas tertentu.
+
+Secara ideal, karakteristik pembatas torsi dapat dinyatakan sebagai:
+
+\begin{equation}
+    \left| T_{\text{transmitted}} \right| \leq T_{\text{lim}}
+\end{equation}
+
+Keterangan:
+\begin{itemize}
+    \item $T_{\text{transmitted}}$ adalah torsi yang ditransmisikan (Nm).
+    \item $T_{\text{lim}}$ adalah torsi batas (Nm).
+\end{itemize}
+
+Ketika torsi masukan melampaui nilai batas, mekanisme pembatas dapat mengalami slip sehingga sebagian energi mekanis terdisipasi.
+
+Meskipun demikian, pembatas torsi tidak menghilangkan seluruh beban dinamis. Respons aktualnya dipengaruhi oleh karakteristik gesekan, inersia, kekakuan poros, dan waktu respons mekanisme.
+
+Oleh karena itu, pembatas torsi pada penelitian ini akan dikaji bersama sistem kendali motor adaptif untuk mengetahui pengaruh keduanya terhadap respons keseluruhan sistem.
+
+\subsection{Sistem Kendali PID Adaptif dengan Basis Gain Scheduling}
+
+Proportional-Integral-Derivative (PID) merupakan metode pengendalian umpan balik yang menggunakan tiga komponen utama, yaitu proporsional, integral, dan derivatif.
+
+Pengendali proporsional merespons besar kesalahan, pengendali integral mengurangi kesalahan keadaan tunak, sedangkan pengendali derivatif memberikan respons terhadap perubahan kesalahan.
+
+Persamaan umum PID adalah:
+
+\begin{equation}
+    u(t) = K_p \, e(t) + K_i \int e(t) \, dt + K_d \, \frac{de(t)}{dt}
+\end{equation}
+
+Dengan:
+\begin{itemize}
+    \item $u(t)$ adalah sinyal kendali.
+    \item $e(t)$ adalah kesalahan antara nilai referensi dan nilai aktual.
+    \item $K_p$ adalah gain proporsional.
+    \item $K_i$ adalah gain integral.
+    \item $K_d$ adalah gain derivatif.
+\end{itemize}
+
+Pada PID konvensional, nilai ketiga gain umumnya ditetapkan tetap. Kondisi ini dapat menjadi keterbatasan ketika sistem mengalami perubahan beban yang cukup besar.
+
+Untuk mengatasi hal tersebut, penelitian ini menggunakan pendekatan Adaptive PID berbasis gain scheduling.
+
+Metode gain scheduling memungkinkan nilai parameter pengendali disesuaikan berdasarkan kondisi operasi yang sedang berlangsung. Penjadwalan gain dapat dilakukan berdasarkan tingkat kesalahan kecepatan, perubahan kesalahan, atau indikator pembebanan sistem.
+
+Secara umum, parameter pengendali dapat dinyatakan sebagai:
+
+\begin{equation}
+    \begin{aligned}
+        K_p &= f_1(\rho) \\
+        K_i &= f_2(\rho) \\
+        K_d &= f_3(\rho)
+    \end{aligned}
+\end{equation}
+
+Dengan ρ merupakan variabel kondisi operasi yang ditentukan dari indikator pembebanan dan respons sistem.
+
+Dalam implementasinya, perubahan gain harus dilakukan secara terkontrol agar tidak menghasilkan perubahan sinyal kendali yang terlalu besar.
+
+Pada penelitian ini, Adaptive PID digunakan untuk mengatur kecepatan motor induksi melalui VFD. Sistem akan menerima umpan balik kecepatan motor dan mempertimbangkan kondisi pembebanan sebagai informasi tambahan untuk menentukan parameter kendali.
+
+Kinerja metode ini akan dibandingkan dengan PID konvensional untuk mengetahui pengaruh penyesuaian gain terhadap kestabilan kecepatan, lonjakan torsi, dan waktu pemulihan sistem.
+
+\subsection{Simulasi Dinamis Menggunakan MATLAB/Simulink}
+
+MATLAB/Simulink merupakan lingkungan komputasi dan pemodelan yang dapat digunakan untuk mengembangkan sistem dinamis berdasarkan persamaan matematis maupun model fisik.
+
+Dalam penelitian ini, Simulink digunakan untuk mengintegrasikan model motor induksi, gearbox planet, pembatas torsi, sistem rantai, dan pengendali adaptif.
+
+Setiap subsistem dikembangkan secara terpisah sebelum diintegrasikan menjadi satu model sistem penggerak konveyor.
+
+MATLAB digunakan untuk perhitungan parameter, pengolahan data simulasi, analisis numerik, dan evaluasi hasil. Simscape dapat digunakan untuk membantu membangun model fisik mekanis apabila pendekatan tersebut diperlukan dalam pengembangan model hybrid.
+
+Hasil simulasi selanjutnya diolah menggunakan Python untuk kebutuhan integrasi antarmuka dan visualisasi. Tkinter digunakan sebagai antarmuka pengguna untuk mengatur parameter dan menjalankan skenario simulasi, sedangkan GNUPlot digunakan untuk menampilkan grafik karakteristik sistem.
+
+\subsection{Parameter Untuk Evaluasi Kinerja Sistem}
+
+Evaluasi dilakukan untuk mengetahui kemampuan sistem penggerak dalam menghadapi perubahan beban. Beberapa parameter yang digunakan adalah:
+
+1. Torsi puncak: Menunjukkan nilai torsi maksimum yang terjadi selama proses simulasi.
+2. Tegangan rantai: Menunjukkan gaya tarik yang dialami rantai selama operasi.
+3. Penyimpangan kecepatan: Menunjukkan perbedaan antara kecepatan referensi dan kecepatan aktual.
+4. Faktor distribusi beban: Menunjukkan tingkat ketidakmerataan pembebanan pada planet gear.
+5. Gaya kontak roda gigi: Digunakan untuk menganalisis karakteristik pembebanan pada pasangan gigi.
+6. Waktu pemulihan: Menunjukkan waktu yang diperlukan sistem untuk kembali mendekati kondisi operasi yang ditentukan.
+7. Konsumsi energi: Digunakan untuk mengevaluasi kebutuhan energi pada masing-masing konfigurasi penggerak.
+
+Perbandingan dilakukan pada tiga konfigurasi, yaitu sistem penggerak konvensional, sistem dengan planetary gearbox dan pembatas torsi, serta sistem terintegrasi dengan kendali adaptif.
+
+\subsection{Previous Research dan Research Gap}
+
+Penelitian mengenai konveyor rantai pertambangan, transmisi roda gigi planet, dan pengendalian motor telah berkembang dalam berbagai pendekatan.
+
+Lu et al. (2023) mengkaji getaran longitudinal dan torsional pada sistem penggerak rantai konveyor scraper. Jiang et al. (2022) membahas karakteristik dinamis rantai pada berbagai kondisi kerja, sedangkan penelitian mengenai pengendalian tegangan rantai juga telah dikembangkan untuk menghadapi perubahan kekakuan dan pembebanan acak.
+
+Pada sisi transmisi, penelitian mengenai roda gigi planet telah membahas distribusi beban antarplanet, kekakuan meshing, kesalahan posisi komponen, serta respons dinamis pada kondisi operasi yang berbeda.
+
+Sementara itu, penelitian pengendalian motor induksi telah mengembangkan berbagai metode PID, gain scheduling, dan pengendalian vektor untuk meningkatkan respons kecepatan dan torsi.
+
+Berdasarkan kajian tersebut, penelitian ini diarahkan pada pengembangan model terintegrasi yang menghubungkan dinamika motor induksi, transmisi roda gigi planet dua tingkat, pembatas torsi mekanis, dan kendali motor adaptif dalam satu sistem penggerak konveyor rantai.
+
+Fokus analisis tidak hanya diarahkan pada pengurangan lonjakan torsi, tetapi juga pada pengaruh perubahan pembebanan terhadap distribusi beban roda gigi planet dan tegangan rantai.
+
+Dengan demikian, penelitian ini diharapkan dapat memberikan gambaran yang lebih menyeluruh mengenai hubungan antara respons pengendalian motor dan karakteristik mekanis sistem transmisi ketika menghadapi pembebanan transien.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Pemodelan Matematika}
+
+Model matematis disusun dengan membagi sistem penggerak menjadi beberapa subsistem. Setiap subsistem memiliki persamaan gerak dan parameter tersendiri, tetapi seluruhnya dihubungkan melalui torsi, kecepatan sudut, gaya, dan perpindahan.
+
+Pendekatan ini dipilih agar pengaruh perubahan beban material dapat ditelusuri dari rantai konveyor hingga ke motor dan gearbox. Model juga harus dapat menunjukkan apakah lonjakan beban pada rantai menyebabkan peningkatan torsi pada transmisi serta perubahan distribusi gaya pada \textit{planet gear}.
+
+Secara umum, pemodelan menggunakan hukum tegangan motor, hukum Newton, hubungan kinematika roda gigi, dan model elastis-viskos untuk rantai. Pendekatan tersebut sejalan dengan penelitian mengenai dinamika rantai \textit{scraper conveyor}, pemodelan dinamis \textit{planetary gear}, dan sistem elektromekanis motor induksi.
+
+% =====================================================
+\subsection{Konfigurasi dan Asumsi Pemodelan}
+
+Sistem yang dimodelkan terdiri atas:
+\begin{enumerate}
+    \item Motor induksi tiga fase yang dikendalikan melalui VFD.
+    \item Gearbox planet dua tingkat dengan \textit{ring gear} tetap.
+    \item \textit{Mechanical torque limiter} pada sisi keluaran gearbox.
+    \item Sproket penggerak yang terhubung dengan rantai.
+    \item Rantai konveyor dan \textit{scraper} yang membawa material.
+    \item Beban material yang berubah terhadap waktu.
+\end{enumerate}
+
+Untuk menyederhanakan pemodelan awal, digunakan beberapa asumsi berikut:
+\begin{itemize}
+    \item Motor bekerja dalam kondisi tiga fase seimbang.
+    \item Parameter listrik motor dianggap konstan pada satu skenario simulasi.
+    \item Setiap tingkat gearbox menggunakan konfigurasi \textit{sun gear} sebagai input, \textit{ring gear} tetap, dan \textit{carrier} sebagai output.
+    \item Gearbox memiliki kekakuan kontak dan redaman pada pasangan roda gigi.
+    \item Rantai dimodelkan sebagai beberapa elemen massa yang terhubung secara elastis dan viskos.
+    \item Beban material dapat berubah terhadap waktu sesuai skenario pengujian.
+    \item Efek kehilangan energi diperhitungkan melalui efisiensi transmisi, gesekan, dan redaman.
+\end{itemize}
+
+Asumsi tersebut merupakan dasar model awal. Efek seperti temperatur, keausan, deformasi plastis, dan perubahan sifat material tidak dimasukkan pada tahap pertama.
+
+% =====================================================
+\subsection{Pemodelan Matematis Motor Induksi Tiga Fase}
+
+Motor induksi tiga fase digunakan sebagai sumber tenaga mekanis untuk menggerakkan sistem konveyor. Pengaturan kecepatan dilakukan melalui VFD dengan pendekatan \textit{Field-Oriented Control} (FOC).
+
+Untuk keperluan simulasi, motor dimodelkan menggunakan persamaan tegangan pada kerangka referensi d-q. Transformasi d-q digunakan untuk mengubah besaran listrik tiga fase menjadi dua komponen sumbu yang lebih mudah dianalisis.
+
+\subsubsection{Persamaan Tegangan Motor}
+
+Persamaan tegangan stator pada kerangka referensi d-q adalah:
+\[
+v_{ds}=R_s i_{ds}+\frac{d\psi_{ds}}{dt}-\omega_e\psi_{qs}
+\]
+\[
+v_{qs}=R_s i_{qs}+\frac{d\psi_{qs}}{dt}+\omega_e\psi_{ds}
+\]
+
+Untuk rotor yang tidak memiliki hubungan listrik eksternal, persamaan tegangan rotor adalah:
+\[
+0=R_r i_{dr}+\frac{d\psi_{dr}}{dt}
+-(\omega_e-\omega_r)\psi_{qr}
+\]
+\[
+0=R_r i_{qr}+\frac{d\psi_{qr}}{dt}
++(\omega_e-\omega_r)\psi_{dr}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $v_{ds},v_{qs}$: tegangan stator pada sumbu d dan q (V).
+    \item $i_{ds},i_{qs}$: arus stator pada sumbu d dan q (A).
+    \item $i_{dr},i_{qr}$: arus rotor pada sumbu d dan q (A).
+    \item $R_s,R_r$: resistansi stator dan rotor ($\Omega$).
+    \item $\psi_{ds},\psi_{qs}$: fluks stator (Wb).
+    \item $\psi_{dr},\psi_{qr}$: fluks rotor (Wb).
+    \item $\omega_e$: kecepatan sudut kerangka referensi (rad/s).
+    \item $\omega_r$: kecepatan sudut listrik rotor (rad/s).
+\end{itemize}
+
+Persamaan fluks dapat dituliskan sebagai:
+\[
+\psi_{ds}=L_s i_{ds}+L_m i_{dr}
+\]
+\[
+\psi_{qs}=L_s i_{qs}+L_m i_{qr}
+\]
+\[
+\psi_{dr}=L_r i_{dr}+L_m i_{ds}
+\]
+\[
+\psi_{qr}=L_r i_{qr}+L_m i_{qs}
+\]
+
+Dengan $L_s$ merupakan induktansi stator, $L_r$ induktansi rotor, dan $L_m$ induktansi magnetisasi.
+
+Persamaan tersebut membentuk model listrik motor yang digunakan untuk menghitung perubahan arus dan fluks selama motor menerima perintah pengendalian dari VFD.
+
+\subsubsection{Persamaan Torsi Elektromagnetik}
+
+Torsi elektromagnetik motor dihitung menggunakan hubungan fluks dan arus stator:
+\[
+T_e=\frac{3}{2}p(\psi_{ds}i_{qs}-\psi_{qs}i_{ds})
+\]
+
+Dengan:
+\begin{itemize}
+    \item $T_e$: torsi elektromagnetik (Nm).
+    \item $p$: jumlah pasangan kutub motor.
+\end{itemize}
+
+Persamaan tersebut menggunakan konvensi transformasi d-q yang konsisten dengan koefisien $3/2$.
+
+Dalam pendekatan FOC, komponen arus sumbu d digunakan untuk mengatur fluks, sedangkan komponen arus sumbu q digunakan untuk mengatur torsi. Dengan demikian, perubahan torsi dapat dikendalikan melalui pengaturan arus sumbu q.
+
+\subsubsection{Persamaan Dinamika Mekanis Motor}
+
+Respons mekanis motor dinyatakan berdasarkan hukum Newton untuk gerak rotasi:
+\[
+J_m\frac{d\omega_m}{dt}
+=T_e-T_{g,in}-B_m\omega_m
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $J_m$: momen inersia rotor motor (kg$\cdot$m$^2$).
+    \item $\omega_m$: kecepatan sudut rotor (rad/s).
+    \item $T_{g,in}$: torsi reaksi dari gearbox pada sisi input (Nm).
+    \item $B_m$: koefisien gesekan viskos motor (N$\cdot$m$\cdot$s/rad).
+\end{itemize}
+
+Persamaan tersebut digunakan untuk mengetahui perubahan kecepatan motor akibat perbedaan antara torsi elektromagnetik dan torsi beban yang diteruskan oleh gearbox.
+
+% =====================================================
+\subsection{Pemodelan Matematis Gearbox Planet Dua Tingkat}
+
+Gearbox yang digunakan terdiri atas dua tingkat reduksi roda gigi planet. Setiap tingkat menggunakan konfigurasi \textit{sun gear} sebagai input, \textit{ring gear} dalam kondisi tetap, dan \textit{planet carrier} sebagai output.
+
+\subsubsection{Hubungan Kinematika Roda Gigi Planet}
+
+Hubungan kecepatan sudut roda gigi planet sederhana dapat dituliskan menggunakan persamaan Willis:
+\[
+\frac{\omega_s-\omega_c}
+{\omega_r-\omega_c}
+=-\frac{N_r}{N_s}
+\]
+
+Dengan:
+\begin{itemize}
+    \item $\omega_s$: kecepatan sudut \textit{sun gear}.
+    \item $\omega_r$: kecepatan sudut \textit{ring gear}.
+    \item $\omega_c$: kecepatan sudut \textit{carrier}.
+    \item $N_s$: jumlah gigi \textit{sun gear}.
+    \item $N_r$: jumlah gigi \textit{ring gear}.
+\end{itemize}
+
+Karena \textit{ring gear} dalam keadaan tetap, maka:
+\[
+\omega_r=0
+\]
+
+Sehingga rasio reduksi satu tingkat adalah:
+\[
+i= \frac{\omega_s}{\omega_c}
+=1+\frac{N_r}{N_s}
+\]
+
+Untuk dua tingkat reduksi:
+\[
+i_1=1+\frac{N_{r1}}{N_{s1}}
+\]
+\[
+i_2=1+\frac{N_{r2}}{N_{s2}}
+\]
+
+Rasio reduksi keseluruhan:
+\[
+i_{total}=i_1i_2
+\]
+
+Dengan demikian, kecepatan keluaran ideal gearbox adalah:
+\[
+\omega_{out}=\frac{\omega_m}{i_{total}}
+\]
+
+Hubungan tersebut digunakan sebagai dasar perhitungan awal. Pada model dinamis, kecepatan aktual juga dipengaruhi oleh deformasi elastis, \textit{backlash}, dan getaran pada pasangan roda gigi.
+
+\subsubsection{Hubungan Torsi dan Efisiensi Gearbox}
+
+Torsi keluaran setiap tingkat dihitung dengan mempertimbangkan efisiensi transmisi:
+\[
+T_1=T_{in}i_1\eta_1
+\]
+\[
+T_{out}=T_1i_2\eta_2
+\]
+
+Sehingga:
+\[
+T_{out}=T_{in}i_1i_2\eta_1\eta_2
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $T_{in}$: torsi masukan gearbox (Nm).
+    \item $T_1$: torsi keluaran tingkat pertama (Nm).
+    \item $T_{out}$: torsi keluaran tingkat kedua (Nm).
+    \item $\eta_1,\eta_2$: efisiensi masing-masing tingkat.
+\end{itemize}
+
+Persamaan tersebut merupakan pendekatan hubungan torsi pada kondisi operasi yang telah ditentukan. Untuk simulasi dinamis, pengaruh inersia dan torsi akibat percepatan komponen gearbox juga perlu dimasukkan.
+
+\subsubsection{Model Dinamis Hybrid Gearbox}
+
+Model \textit{hybrid} digunakan untuk menggabungkan dinamika keseluruhan transmisi dengan gerakan dan interaksi komponen individual.
+
+Model ini dibagi menjadi dua bagian:
+\begin{enumerate}
+    \item Model parameter terkumpul untuk menganalisis respons torsi dan kecepatan sistem.
+    \item Model \textit{multibody} untuk menganalisis gerakan, gaya kontak, dan distribusi beban pada \textit{sun gear}, \textit{planet gear}, \textit{ring gear}, dan \textit{carrier}.
+\end{enumerate}
+
+Pendekatan model dinamis roda gigi planet dengan kekakuan \textit{meshing} yang berubah terhadap waktu telah digunakan dalam penelitian Xiao et al.\ (2020). Ryali dan Talbot (2021) juga mengembangkan model distribusi beban dinamis yang mempertimbangkan karakteristik kontak dan kesalahan posisi komponen.
+
+Persamaan umum gerak sistem dapat dituliskan sebagai:
+\[
+\mathbf{M}\ddot{\mathbf q}
++
+(\mathbf C+\mathbf G)\dot{\mathbf q}
++
+\mathbf K_b\mathbf q
++
+\mathbf Q_{mesh}
+=
+\mathbf F_{ext}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $\mathbf M$: matriks massa dan inersia komponen.
+    \item $\mathbf C$: matriks redaman.
+    \item $\mathbf G$: matriks pengaruh rotasi, jika efek giroskopik dimasukkan.
+    \item $\mathbf K_b$: matriks kekakuan bantalan dan penyangga.
+    \item $\mathbf q$: vektor koordinat umum.
+    \item $\mathbf Q_{mesh}$: gaya dan torsi akibat kontak roda gigi.
+    \item $\mathbf F_{ext}$: gaya dan torsi eksternal.
+\end{itemize}
+
+Vektor koordinat umum dapat memuat perpindahan radial arah $x$ dan $y$ serta rotasi setiap komponen roda gigi.
+
+Untuk setiap pasangan kontak \textit{sun}--\textit{planet} dan \textit{planet}--\textit{ring}, deformasi relatif pada arah garis kontak dapat dinyatakan sebagai:
+\[
+\delta_j=\mathbf n_j^T
+(\mathbf u_a-\mathbf u_b)
++r_a\theta_a
+\pm r_b\theta_b-e_j(t)
+\]
+
+Dengan:
+\begin{itemize}
+    \item $\delta_j$: deformasi relatif pasangan roda gigi ke-$j$.
+    \item $\mathbf n_j$: vektor satuan arah garis kontak.
+    \item $\mathbf u_a,\mathbf u_b$: perpindahan translasi kedua komponen.
+    \item $r_a,r_b$: jari-jari dasar roda gigi.
+    \item $\theta_a,\theta_b$: perpindahan sudut komponen.
+    \item $e_j(t)$: kesalahan transmisi yang berubah terhadap waktu.
+\end{itemize}
+
+Tanda pada suku rotasi disesuaikan dengan orientasi garis kontak dan jenis pasangan roda gigi, yaitu kontak eksternal atau internal.
+
+Gaya kontak kemudian dihitung menggunakan:
+\[
+F_{mesh,j}=k_{mesh,j}(t)\delta_j+
+c_{mesh,j}\dot{\delta}_j
+\]
+
+Persamaan tersebut berlaku selama kontak berada pada kondisi aktif. Untuk memperhitungkan \textit{backlash}, deformasi kontak dapat diganti dengan fungsi nonlinear:
+\[
+f(\delta)=
+\begin{cases}
+\delta-b, & \delta>b\\
+0, & -b\leq\delta\leq b\\
+\delta+b, & \delta<-b
+\end{cases}
+\]
+
+Sehingga gaya kontak menjadi:
+\[
+F_{mesh,j}=k_{mesh,j}(t)f(\delta_j)
++c_{mesh,j}\frac{df(\delta_j)}{dt}
+\]
+
+Dengan $b$ merupakan setengah celah \textit{backlash} yang digunakan dalam model.
+
+Persamaan ini memungkinkan simulasi mempertimbangkan perubahan kekakuan kontak, redaman, dan celah antar-gigi. Untuk implementasi awal, kontak roda gigi dapat dimodelkan tanpa \textit{backlash} terlebih dahulu, kemudian efek \textit{backlash} ditambahkan pada pengembangan berikutnya.
+
+\subsubsection{Faktor Distribusi Beban Planet Gear}
+
+Beban yang diterima masing-masing \textit{planet gear} perlu dianalisis untuk mengetahui tingkat keseragaman distribusi gaya kontak.
+
+Faktor distribusi beban dapat dihitung dengan:
+\[
+K_\gamma=
+\frac{F_{max}}{F_{average}}
+\]
+
+Dengan:
+\[
+F_{average}=\frac{1}{n_p}
+\sum_{j=1}^{n_p}F_j
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $K_\gamma$: faktor distribusi beban.
+    \item $F_{max}$: gaya kontak maksimum.
+    \item $F_j$: gaya kontak pada \textit{planet gear} ke-$j$.
+    \item $n_p$: jumlah \textit{planet gear}.
+\end{itemize}
+
+Nilai faktor yang mendekati satu menunjukkan distribusi beban yang lebih merata. Pengukuran dilakukan pada kelompok kontak yang sama dan pada kondisi pembebanan yang sama.
+
+% =====================================================
+\subsection{Pemodelan Mechanical Torque Limiter}
+
+Pembatas torsi mekanis ditempatkan pada sisi keluaran gearbox sebelum sproket penggerak. Komponen ini berfungsi membatasi torsi yang diteruskan ketika sistem mengalami pembebanan berlebih.
+
+Untuk model awal, \textit{torque limiter} direpresentasikan sebagai kopling dengan kekakuan dan redaman torsional yang memiliki batas torsi maksimum.
+
+Torsi sebelum pembatasan:
+\[
+T^*=k_{tl}(\theta_g-\theta_s)
++c_{tl}(\omega_g-\omega_s)
+\]
+
+Torsi yang diteruskan:
+\[
+T_{tl}=
+\begin{cases}
+T_{lim}, & T^*>T_{lim}\\
+T^*, & -T_{lim}\leq T^*\leq T_{lim}\\
+-T_{lim}, & T^*<-T_{lim}
+\end{cases}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $T_{tl}$: torsi yang diteruskan \textit{torque limiter} (Nm).
+    \item $T_{lim}$: batas torsi mekanis (Nm).
+    \item $k_{tl}$: kekakuan torsional kopling (N$\cdot$m/rad).
+    \item $c_{tl}$: redaman torsional (N$\cdot$m$\cdot$s/rad).
+    \item $\theta_g,\theta_s$: posisi sudut pada kedua sisi kopling.
+    \item $\omega_g,\omega_s$: kecepatan sudut pada kedua sisi kopling.
+\end{itemize}
+
+Ketika torsi yang dibutuhkan melebihi batas, model menghasilkan selisih kecepatan antara sisi masukan dan keluaran. Kondisi ini merepresentasikan terjadinya \textit{slip} pada \textit{torque limiter}.
+
+Energi yang terdisipasi akibat \textit{slip} dapat diperkirakan melalui:
+\[
+P_{slip}=T_{tl}|\omega_g-\omega_s|
+\]
+
+Persamaan tersebut digunakan untuk mengevaluasi energi yang hilang selama pembatas torsi bekerja. Pada model yang lebih rinci, karakteristik gesekan dan perubahan temperatur akibat \textit{slip} dapat ditambahkan.
+
+% =====================================================
+\subsection{Pemodelan Matematis Sproket Penggerak}
+
+Sproket merupakan komponen yang mengubah gerakan rotasi menjadi gerakan translasi rantai. Hubungan antara kecepatan sudut sproket dan kecepatan rantai ditentukan oleh jari-jari \textit{pitch} sproket.
+
+Jari-jari \textit{pitch} dapat dihitung menggunakan:
+\[
+R_p=\frac{p_c}{2\sin(\pi/Z)}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $R_p$: jari-jari \textit{pitch} sproket (m).
+    \item $p_c$: \textit{pitch} atau jarak antar-pin rantai (m).
+    \item $Z$: jumlah gigi sproket.
+\end{itemize}
+
+Kecepatan linear rantai secara ideal adalah:
+\[
+v_c=R_p\omega_s
+\]
+
+Percepatan linear rantai:
+\[
+a_c=R_p\alpha_s
+\]
+
+Dengan:
+\begin{itemize}
+    \item $v_c$: kecepatan rantai (m/s).
+    \item $\omega_s$: kecepatan sudut sproket (rad/s).
+    \item $a_c$: percepatan rantai (m/s$^2$).
+    \item $\alpha_s$: percepatan sudut sproket (rad/s$^2$).
+\end{itemize}
+
+Hubungan torsi sproket dengan perbedaan tegangan rantai pada sisi kencang dan sisi kendur adalah:
+\[
+T_s=R_p(F_t-F_s)
+\]
+
+Dengan $F_t$ merupakan tegangan sisi kencang dan $F_s$ merupakan tegangan sisi kendur.
+
+Hubungan tersebut merupakan pendekatan ideal. Pada sistem aktual, efek poligon akibat keterlibatan rantai dengan gigi sproket dapat menyebabkan perubahan kecepatan sesaat. Efek ini dapat dimasukkan sebagai faktor tambahan pada model dinamis.
+
+% =====================================================
+\subsection{Pemodelan Dinamis Rantai Konveyor}
+
+Rantai konveyor dimodelkan sebagai beberapa elemen massa yang saling terhubung melalui elemen elastis dan redaman. Pendekatan ini digunakan untuk menggambarkan perubahan tegangan sepanjang rantai.
+
+Model Kelvin--Voigt digunakan untuk merepresentasikan sifat elastis dan viskos pada setiap segmen rantai. Pendekatan serupa digunakan dalam penelitian mengenai karakteristik tegangan \textit{scraper chain} pada kondisi beban yang berubah terhadap waktu.
+
+\subsubsection{Gaya pada Segmen Rantai}
+
+Gaya pada segmen rantai ke-$i$ dinyatakan sebagai:
+\[
+F_i=k_i(x_{i+1}-x_i-l_i)
++c_i(v_{i+1}-v_i)
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $F_i$: gaya tarik segmen rantai ke-$i$ (N).
+    \item $k_i$: kekakuan segmen rantai (N/m).
+    \item $c_i$: koefisien redaman (N$\cdot$s/m).
+    \item $x_i,x_{i+1}$: perpindahan elemen rantai (m).
+    \item $v_i,v_{i+1}$: kecepatan elemen rantai (m/s).
+    \item $l_i$: panjang awal segmen rantai (m).
+\end{itemize}
+
+Gaya tersebut menunjukkan bahwa tegangan rantai dipengaruhi oleh perubahan panjang segmen dan perbedaan kecepatan antara elemen yang terhubung.
+
+\subsubsection{Persamaan Gerak Elemen Rantai}
+
+Berdasarkan hukum Newton, persamaan gerak elemen rantai ke-$i$ adalah:
+\[
+m_i\ddot{x}_i=
+F_{i-1}-F_i-f_i+F_{ext,i}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $m_i$: massa ekuivalen elemen rantai (kg).
+    \item $\ddot{x}_i$: percepatan elemen rantai (m/s$^2$).
+    \item $F_{i-1}$: gaya dari elemen sebelumnya (N).
+    \item $F_i$: gaya menuju elemen berikutnya (N).
+    \item $f_i$: gaya hambat pada elemen (N).
+    \item $F_{ext,i}$: gaya eksternal pada elemen (N).
+\end{itemize}
+
+Untuk seluruh rantai, persamaan tersebut dapat disusun menjadi bentuk matriks:
+\[
+\mathbf M_c\ddot{\mathbf x}
++\mathbf C_c\dot{\mathbf x}
++\mathbf K_c\mathbf x
+=\mathbf F_c
+\]
+
+Dengan:
+\begin{itemize}
+    \item $\mathbf M_c$: matriks massa rantai.
+    \item $\mathbf C_c$: matriks redaman rantai.
+    \item $\mathbf K_c$: matriks kekakuan rantai.
+    \item $\mathbf x$: vektor perpindahan elemen rantai.
+    \item $\mathbf F_c$: vektor gaya eksternal dan gaya penggerak.
+\end{itemize}
+
+Model diskret tersebut memungkinkan pengamatan perubahan tegangan pada beberapa posisi sepanjang konveyor, bukan hanya pada satu titik pengukuran.
+
+% =====================================================
+\subsection{Pemodelan Beban Material}
+
+Beban material merupakan salah satu sumber utama perubahan tahanan mekanis pada konveyor. Besarnya dipengaruhi oleh massa material yang diangkut, kemiringan lintasan, gesekan, serta perubahan laju masuk material.
+
+Untuk model awal, beban material direpresentasikan sebagai massa ekuivalen yang bergerak bersama rantai.
+
+\subsubsection{Massa Material pada Konveyor}
+
+Apabila laju aliran massa material diketahui, massa material yang berada pada konveyor dapat diperkirakan menggunakan:
+\[
+m_{mat}=\dot m\frac{L}{v_c}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $m_{mat}$: massa material pada konveyor (kg).
+    \item $\dot m$: laju aliran massa material (kg/s).
+    \item $L$: panjang lintasan konveyor (m).
+    \item $v_c$: kecepatan rantai (m/s).
+\end{itemize}
+
+Persamaan tersebut berlaku untuk kondisi aliran material yang relatif merata dan kecepatan rantai yang tidak berubah secara signifikan selama interval pengamatan. Untuk kondisi transien, perubahan massa material dapat dimodelkan sebagai fungsi waktu:
+\[
+\frac{dm_{mat}}{dt}
+=\dot m_{in}-\dot m_{out}
+\]
+
+Dengan $\dot m_{in}$ merupakan laju material masuk dan $\dot m_{out}$ merupakan laju material keluar.
+
+\subsubsection{Gaya Hambat Material}
+
+Gaya hambat material dipengaruhi oleh gaya gravitasi, gesekan, dan kondisi lintasan konveyor.
+
+Pendekatan gaya hambat dapat dinyatakan sebagai:
+\[
+F_{res}=
+\mu_{eff}m_{tot}g\cos\alpha
++m_{tot}g\sin\alpha
++F_{add}
+\]
+
+Keterangan:
+\begin{itemize}
+    \item $F_{res}$: gaya hambat total (N).
+    \item $\mu_{eff}$: koefisien hambatan efektif.
+    \item $m_{tot}$: massa ekuivalen rantai, \textit{scraper}, dan material yang bergerak (kg).
+    \item $g$: percepatan gravitasi (m/s$^2$).
+    \item $\alpha$: sudut kemiringan lintasan.
+    \item $F_{add}$: gaya hambat tambahan (N).
+\end{itemize}
+
+Nilai $F_{add}$ dapat mewakili hambatan akibat kondisi lintasan, penumpukan material, dan faktor mekanis lain yang belum dimodelkan secara terpisah.
+
+Untuk konveyor horizontal, nilai sudut kemiringan adalah nol sehingga komponen gaya gravitasi sepanjang lintasan menjadi nol.
+
+\subsubsection{Beban Transien}
+
+Perubahan beban material dimodelkan sebagai gangguan yang berubah terhadap waktu:
+\[
+F_{dist}(t)=F_0+\Delta F(t)
+\]
+
+Dengan:
+\begin{itemize}
+    \item $F_0$: gaya hambat dasar.
+    \item $\Delta F(t)$: perubahan gaya akibat gangguan pembebanan.
+\end{itemize}
+
+Untuk pengujian simulasi, perubahan beban dapat dibuat dalam beberapa bentuk, seperti:
+\begin{enumerate}
+    \item Beban konstan sebagai kondisi operasi normal.
+    \item Kenaikan beban secara bertahap.
+    \item Kenaikan beban secara mendadak.
+    \item Beban kejut dalam interval waktu tertentu.
+\end{enumerate}
+
+Model ini digunakan untuk mengamati respons sistem terhadap kondisi pembebanan yang berbeda.
+
+% =====================================================
+\subsection{Pemodelan Kendali Adaptive PID Berbasis Gain Scheduling}
+
+Kendali \textit{Adaptive PID} digunakan untuk mengatur kecepatan motor melalui VFD. Penyesuaian parameter dilakukan berdasarkan kondisi operasi sistem.
+
+Kesalahan kecepatan dihitung menggunakan:
+\[
+e(t)=\omega_{ref}(t)-\omega_m(t)
+\]
+
+Persamaan kendali PID adalah:
+\[
+u(t)=K_p e(t)
++K_i\int e(t)\,dt
++K_d\frac{de(t)}{dt}
+\]
+
+Pada metode \textit{gain scheduling}, ketiga parameter pengendali ditentukan berdasarkan indikator kondisi operasi $\rho$:
+\[
+K_p=K_p(\rho)
+\]
+\[
+K_i=K_i(\rho)
+\]
+\[
+K_d=K_d(\rho)
+\]
+
+Indikator $\rho$ dapat dibentuk berdasarkan besar kesalahan kecepatan dan estimasi pembebanan. Salah satu pendekatan yang dapat digunakan adalah:
+\[
+\rho=
+w_1\frac{|e|}{e_{max}}
++w_2\frac{|\hat T_L|}{T_{L,max}}
+\]
+
+Dengan $w_1$ dan $w_2$ merupakan bobot yang jumlahnya satu, sedangkan $\hat T_L$ merupakan estimasi torsi beban.
+
+Nilai gain dapat ditentukan melalui beberapa titik operasi, kemudian diinterpolasi untuk memperoleh nilai gain pada kondisi di antaranya.
+
+Sebagai contoh, jika dua kondisi operasi memiliki nilai gain berbeda, interpolasi linier dapat digunakan:
+\[
+K_p(\rho)=K_{p,1}
++\frac{\rho-\rho_1}{\rho_2-\rho_1}
+(K_{p,2}-K_{p,1})
+\]
+
+Pendekatan serupa digunakan untuk menentukan $K_i$ dan $K_d$.
+
+Sinyal kendali selanjutnya dibatasi sesuai rentang operasi VFD:
+\[
+u_{min}\leq u(t)\leq u_{max}
+\]
+
+Pembatasan ini diperlukan agar sinyal kendali tidak melampaui kemampuan perangkat penggerak. Implementasi juga perlu dilengkapi mekanisme \textit{anti-windup} untuk mencegah akumulasi integral berlebihan ketika keluaran kendali mencapai batasnya.
+
+% =====================================================
+\subsection{Integrasi Model Matematis Sistem}
+
+Setelah setiap subsistem dimodelkan, seluruh persamaan diintegrasikan menjadi satu sistem dinamis.
+
+Hubungan antarbagian adalah sebagai berikut:
+\begin{enumerate}
+    \item VFD memberikan suplai listrik dengan frekuensi dan tegangan yang diatur oleh pengendali.
+    \item Motor induksi menghasilkan torsi elektromagnetik berdasarkan kondisi arus dan fluks.
+    \item Gearbox planet meneruskan torsi dengan perubahan kecepatan sesuai rasio reduksi.
+    \item \textit{Torque limiter} membatasi torsi yang diteruskan ketika terjadi pembebanan berlebih.
+    \item Sproket mengubah torsi keluaran menjadi gaya penggerak rantai.
+    \item Rantai meneruskan gaya untuk menggerakkan \textit{scraper} dan material.
+    \item Beban material menghasilkan gaya hambat yang memengaruhi respons rantai dan torsi motor.
+\end{enumerate}
+
+Secara keseluruhan, hubungan daya mekanis dapat dinyatakan sebagai:
+\[
+P=T\omega
+\]
+
+Pada kondisi ideal, daya masukan sama dengan daya keluaran. Namun, pada sistem aktual terdapat kehilangan daya akibat gesekan, deformasi, dan redaman.
+
+Model integrasi dapat diselesaikan secara numerik dengan menyusun variabel keadaan yang mencakup arus dan fluks motor, kecepatan motor, koordinat dinamis gearbox, perpindahan elemen rantai, dan kondisi \textit{torque limiter}.
+
+% =====================================================
+\subsection{Parameter yang Dibutuhkan dalam Simulasi}
+
+Parameter model harus ditentukan sebelum simulasi dilakukan. Nilainya diperoleh dari \textit{datasheet}, referensi teknis, atau perhitungan desain.
+
+\begin{longtable}{@{}llcl@{}}
+\toprule
+\textbf{Subsistem} & \textbf{Parameter} & \textbf{Simbol} & \textbf{Satuan} \\
+\midrule
+\endhead
+Motor & Daya nominal & $P_n$ & kW \\
+Motor & Tegangan nominal & $V_n$ & V \\
+Motor & Frekuensi nominal & $f_n$ & Hz \\
+Motor & Resistansi stator & $R_s$ & $\Omega$ \\
+Motor & Resistansi rotor & $R_r$ & $\Omega$ \\
+Motor & Induktansi magnetisasi & $L_m$ & H \\
+Motor & Momen inersia rotor & $J_m$ & kg$\cdot$m$^2$ \\
+Gearbox & Jumlah gigi \textit{sun} & $N_s$ & -- \\
+Gearbox & Jumlah gigi \textit{ring} & $N_r$ & -- \\
+Gearbox & Jumlah planet & $n_p$ & -- \\
+Gearbox & Kekakuan \textit{meshing} & $k_{mesh}$ & N/m \\
+Gearbox & Redaman \textit{meshing} & $c_{mesh}$ & N$\cdot$s/m \\
+\textit{Torque limiter} & Batas torsi & $T_{lim}$ & Nm \\
+Sproket & \textit{Pitch} rantai & $p_c$ & m \\
+Sproket & Jumlah gigi & $Z$ & -- \\
+Rantai & Kekakuan & $k_i$ & N/m \\
+Rantai & Redaman & $c_i$ & N$\cdot$s/m \\
+Rantai & Massa elemen & $m_i$ & kg \\
+Material & Laju aliran massa & $\dot m$ & kg/s \\
+Material & Massa material & $m_{mat}$ & kg \\
+Material & Sudut lintasan & $\alpha$ & rad \\
+\bottomrule
+\end{longtable}
+
+% =====================================================
+\subsection{Skenario Pengujian Simulasi}
+
+Untuk mengetahui karakteristik sistem, simulasi dilakukan melalui beberapa skenario pembebanan.
+
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+\textbf{Skenario} & \textbf{Kondisi} & \textbf{Tujuan} \\
+\midrule
+1 & Operasi tanpa gangguan & Mengetahui respons dasar sistem \\
+2 & Penyalaan dengan beban penuh & Mengamati lonjakan torsi awal \\
+3 & Peningkatan beban bertahap & Mengamati respons terhadap perubahan beban \\
+4 & Pembebanan mendadak & Mengamati respons transien \\
+5 & Beban kejut berulang & Mengevaluasi respons terhadap gangguan berulang \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Setiap skenario dijalankan pada tiga konfigurasi sistem:
+\begin{itemize}
+    \item Konfigurasi A: motor induksi dan gearbox tanpa kendali adaptif maupun \textit{torque limiter}.
+    \item Konfigurasi B: motor induksi, gearbox planet, dan \textit{torque limiter}.
+    \item Konfigurasi C: motor induksi, gearbox planet, \textit{torque limiter}, dan \textit{Adaptive PID}.
+\end{itemize}
+
+Ketiga konfigurasi harus menggunakan parameter motor, rasio transmisi, kondisi awal, serta profil beban yang setara. Dengan demikian, perbedaan hasil dapat dikaitkan dengan perubahan konfigurasi sistem.
+
+% =====================================================
+\subsection{Parameter Evaluasi Hasil Simulasi}
+
+Hasil simulasi dianalisis menggunakan beberapa indikator berikut.
+
+\begin{enumerate}
+    \item \textbf{Torsi puncak}
+    \[
+    T_{peak}=\max |T(t)|
+    \]
+    Digunakan untuk mengetahui torsi maksimum selama simulasi.
+
+    \item \textbf{Tegangan rantai maksimum}
+    \[
+    F_{chain,max}=\max |F_i(t)|
+    \]
+    Digunakan untuk mengetahui tegangan terbesar pada elemen rantai.
+
+    \item \textbf{Penyimpangan kecepatan}
+    \[
+    e_{\omega}(t)=\omega_{ref}(t)-\omega_m(t)
+    \]
+    Digunakan untuk mengevaluasi kemampuan pengendali mempertahankan kecepatan.
+
+    \item \textbf{Faktor distribusi beban planet}
+    \[
+    K_\gamma=\frac{F_{max}}{F_{average}}
+    \]
+    Digunakan untuk mengevaluasi keseragaman distribusi beban.
+
+    \item \textbf{Waktu pemulihan}
+
+    Waktu pemulihan merupakan waktu yang diperlukan sistem untuk kembali berada dalam rentang toleransi kecepatan setelah gangguan diberikan.
+
+    \item \textbf{Energi mekanis}
+    \[
+    E=\int_{t_0}^{t_1}T(t)\omega(t)\,dt
+    \]
+    Digunakan untuk menghitung energi mekanis selama interval simulasi. Perhitungan energi listrik juga dapat dilakukan dengan mengintegrasikan daya masukan motor.
+\end{enumerate}
+
+% =====================================================
+\subsection{Ringkasan Pemodelan}
+
+Berdasarkan persamaan yang telah disusun, sistem penggerak konveyor rantai dimodelkan sebagai sistem elektromekanis yang saling terhubung. Motor induksi menghasilkan torsi berdasarkan kondisi listrik dan pengendalian VFD. Gearbox planet meneruskan torsi melalui dua tingkat reduksi dengan mempertimbangkan dinamika kontak dan distribusi beban. \textit{Torque limiter} membatasi torsi yang diteruskan, sedangkan sproket mengubah gerakan rotasi menjadi gerakan translasi rantai.
+
+Rantai dimodelkan sebagai sistem diskret yang memiliki massa, kekakuan, dan redaman. Beban material dimasukkan sebagai gaya hambat yang dapat berubah terhadap waktu. Seluruh subsistem kemudian diintegrasikan untuk memperoleh respons sistem terhadap berbagai kondisi pembebanan.
+
+Model matematis ini menjadi dasar pengembangan simulasi pada MATLAB/Simulink. Hasilnya akan digunakan untuk membandingkan kinerja setiap konfigurasi sistem penggerak berdasarkan torsi puncak, tegangan rantai, kestabilan kecepatan, distribusi beban \textit{planet gear}, dan konsumsi energi.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Simulasi}
+
+Berikut adalah beberapa kode untuk simulasi :
+
+Python (Otak dari Tkinter)
+
+\lstinputlisting[
+    caption={Python Simulation Model of the Mining Conveyor System},
+    label={lst:simulation}
+]{simulation.py}
+
+Tkinter 
+
+\lstinputlisting[
+    caption={Tkinter-Based Graphical User Interface for the Mining Conveyor Simulation},
+    label={lst:tkinter}
+]{gui.py}
+
+Untuk kode matlab dan SIMSCAPE dapat dilihat di (Karena Kepanjangan dan Banyak ) :https://github.com/KrimG/Simulasi-Fisika-Terapan-Paper
+
+\section{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{6pt} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% optional
+%\supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title.}
+
+% Only for journal Methods and Protocols:
+% If you wish to submit a video article, please do so with any other supplementary material.
+% \supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title. A supporting video article is available at doi: link.}
+
+% Only used for preprtints:
+% \supplementary{The following supporting information can be downloaded at the website of this paper posted on \href{https://www.preprints.org/}{Preprints.org}.}
+
+% Only for journal Hardware:
+% If you wish to submit a video article, please do so with any other supplementary material.
+% \supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title.\vspace{6pt}\\
+%\begin{tabularx}{\textwidth}{lll}
+%\toprule
+%\textbf{Name} & \textbf{Type} & \textbf{Description} \\
+%\midrule
+%S1 & Python script (.py) & Script of python source code used in XX \\
+%S2 & Text (.txt) & Script of modelling code used to make Figure X \\
+%S3 & Text (.txt) & Raw data from experiment X \\
+%S4 & Video (.mp4) & Video demonstrating the hardware in use \\
+%... & ... & ... \\
+%\bottomrule
+%\end{tabularx}
+%}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\authorcontributions{For research articles with several authors, a short paragraph specifying their individual contributions must be provided. The following statements should be used ``Conceptualization, X.X. and Y.Y.; methodology, X.X.; software, X.X.; validation, X.X., Y.Y. and Z.Z.; formal analysis, X.X.; investigation, X.X.; resources, X.X.; data curation, X.X.; writing---original draft preparation, X.X.; writing---review and editing, X.X.; visualization, X.X.; supervision, X.X.; project administration, X.X.; funding acquisition, Y.Y. All authors have read and agreed to the published version of the manuscript.'', please turn to the  \href{http://img.mdpi.org/data/contributor-role-instruction.pdf}{CRediT taxonomy} for the term explanation. Authorship must be limited to those who have contributed substantially to the work~reported.}
+
+\funding{Please add: ``This research received no external funding'' or ``This research was funded by NAME OF FUNDER grant number XXX''. Check carefully that the details given are accurate and use the standard spelling of funding agency names at \url{https://search.crossref.org/funding}, any errors may affect your future funding.}
+
+\institutionalreview{In this section, please add the Institutional Review Board Statement and approval number for studies involving humans or animals. You might choose to exclude this statement if the study did not require ethical approval. Please note that the Editorial Office might ask you for further information. Please add ``The study was conducted in accordance with the Declaration of Helsinki, and approved by the Institutional Review Board (or Ethics Committee) of NAME OF INSTITUTE (protocol code XXX and date of approval).” for studies involving humans OR ``The animal study protocol was approved by the Institutional Review Board (or Ethics Committee) of NAME OF INSTITUTE (protocol code XXX and date of approval).” for studies involving animals OR ``Ethical review and approval were waived for this study due to REASON (please provide a detailed justification).” OR ``Not applicable.” for studies not involving humans or animals.}
+
+\informedconsent{Any research article describing a study involving humans should contain this statement. Please add ``Informed consent was obtained from all subjects involved in the study.'' OR ``Patient consent was waived due to REASON (please provide a detailed justification).'' OR ``Not applicable'' for studies not involving humans. You might also choose to exclude this statement if the study did not involve humans.
+
+Written informed consent for publication must be obtained from participating patients who can be identified (including by the patients themselves). Please state ``Written informed consent has been obtained from the patient(s) to publish this paper.” if applicable.}
+
+\dataavailability{We encourage all authors of articles published in MDPI journals to share their research data. In this section, please provide details regarding where data supporting reported results can be found, including links to publicly archived datasets analyzed or generated during the study. Where no new data were created, or where data are unavailable due to privacy or ethical restrictions, a statement is still required. Suggested Data Availability Statements are available in the section ``MDPI Research Data Policies” at \url{https://www.mdpi.com/ethics}.} 
+
+%\durcstatement{Current research is limited to the [please insert a specific academic field, e.g., XXX], which is beneficial [share benefits and/or primary use] and does not pose a threat to public health or national security. Authors acknowledge the dual-use potential of the research involving xxx and confirm that all necessary precautions have been taken to prevent potential misuse. As an ethical responsibility, authors strictly adhere to relevant national and international laws about DURC. Authors advocate for responsible deployment, ethical considerations, regulatory compliance, and transparent reporting to mitigate misuse risks and foster beneficial outcomes.}
+
+% Only for journal Nursing Reports
+%\publicinvolvement{Please describe how the public (patients, consumers, carers) were involved in the research. Consider reporting against the GRIPP2 (Guidance for Reporting Involvement of Patients and the Public) checklist. If the public were not involved in any aspect of the research add: ``No public involvement in any aspect of this research''.}
+%
+%% Only for journal Nursing Reports
+%\guidelinesstandards{Please add a statement indicating which reporting guideline was used when drafting the report. For example, ``This manuscript was drafted against the XXX (the full name of reporting guidelines and citation) for XXX (type of research) research''. A complete list of reporting guidelines can be accessed via the equator network: \url{https://www.equator-network.org/}.}
+%
+%% Only for journal Nursing Reports
+%\useofartificialintelligence{Please describe in detail any and all uses of artificial intelligence (AI) or AI-assisted tools used in the preparation of the manuscript. This may include, but is not limited to, language translation, language editing and grammar, or generating text. Alternatively, please state that “AI or AI-assisted tools were not used in drafting any aspect of this manuscript”.}
+
+\acknowledgments{In this section, you can acknowledge any support given that is not covered by the author contribution or funding sections. This may include administrative and technical support, or donations in kind (e.g., materials used for experiments). Where GenAI has been used for purposes such as generating text, data, or graphics, or for study design, data collection, analysis, or interpretation of data, please add ``During the preparation of this manuscript/study, the author(s) used [tool name, version information] for the purposes of [description of use]. The authors have reviewed and edited the output and take full responsibility for the content of this publication.”}
+
+\conflictsofinterest{Declare conflicts of interest or state ``The authors declare no conflicts of interest.” Authors must identify and declare any personal circumstances or interests that may be perceived as inappropriately influencing the representation or interpretation of reported research results. Any role of the funders in the design of the study; in the collection, analyses or interpretation of data; in the writing of the manuscript; or in the decision to publish the results must be declared in this section. If there is no role, please state ``The funders had no role in the design of the study; in the collection, analyses, or interpretation of data; in the writing of the manuscript; or in the decision to publish the~results”.} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Optional
+
+%% Only for journal Encyclopedia
+%\entrylink{The Link to this entry published on the encyclopedia platform.}
+
+\abbreviations{Abbreviations}{%
+The following abbreviations are used in this manuscript:\\
+
+\noindent 
+\begin{tabular}{@{}ll}
+MDPI & Multidisciplinary Digital Publishing Institute\\
+DOAJ & Directory of open access journals\\
+TLA   & Three-letter acronym\\
+LD      & Linear dichroism
+\end{tabular}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Optional
+\appendixstart
+\appendix
+\section[\appendixname~\thesection]{}
+\subsection[\appendixname~\thesubsection]{}
+
+The appendix is an optional section that can contain details and data supplemental to the main text---for example, explanations of experimental details that would disrupt the flow of the main text but nonetheless remain crucial to understanding and reproducing the research shown; figures of replicates for experiments of which representative data are shown in the main text can be added here if brief, or as Supplementary Materials. Mathematical proofs of results not central to the paper can be added as an appendix.
+
+\begin{table}[H] 
+\caption{This is a table caption.\label{tab5}}
+%\newcolumntype{C}{>{\centering\arraybackslash}X}
+\begin{tabularx}{\textwidth}{CCC}
+\toprule
+\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}\\
+\midrule
+Entry 1		& Data			& Data\\
+Entry 2		& Data			& Data\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section[\appendixname~\thesection]{}
+
+All appendix sections must be cited in the main text. In the appendices, figures, tables, etc., should be labeled starting with “A”, e.g., Figure A1, Figure A2, etc.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{adjustwidth}{-\extralength}{0cm}
+%\MDPIprintendnotes % Un-comment to print endnotes (heading: Note / Notes by count)
+
+\reftitle{References}
+
+% Please provide either the correct journal abbreviation (e.g. according to the “The list of Title Word Abbreviations” https://portal.issn.org/ltwa) or the full name of the journal. 
+% Citations and references in the Supplementary Materials are permitted provided that they also appear in the reference list here. 
+
+%=====================================
+% References, variant A: external bibliography
+%=====================================
+% \bibliography{your_external_BibTeX_file}
+
+%=====================================
+% References, variant B: internal bibliography
+%=====================================
+
+% ACS format
+\isAPAandChicago{}{%
+\begin{thebibliography}{999}
+% Reference 1
+\bibitem[Author1(year)]{ref-journal}
+Author~1, T. The title of the cited article. {\em Journal Abbreviation} {\bf 2008}, {\em 10}, 142--149.
+% Reference 2
+\bibitem[Author2(year)]{ref-book1}
+Author~1, L. The title of the cited contribution. In {\em The Book Title}; Editor 1, F., Editor 2, A., Eds.; Publishing House: City, Country, 2007; pp. 32--58.
+% Reference 3
+\bibitem[Author3 and Author4 (year)]{ref-book2}
+Author 1, A.; Author 2, B. \textit{Book Title}, 3rd ed.; Publisher: Publisher Location, Country, 2008; pp. 154--196.
+% Reference 4
+\bibitem[Author5 and Author6(year)]{ref-unpublish}
+Author 1, A.B.; Author 2, C. Title of Unpublished Work. \textit{Abbreviated Journal Name} year, \textit{phrase indicating stage of publication (submitted; accepted; in press)}.
+% Reference 5
+\bibitem[Author7(year)]{ref-url}
+Title of Site. Available online: URL (accessed on Day Month Year).
+% Reference 6
+\bibitem[Author8 et al.(year)]{ref-proceeding}
+Author 1, A.B.; Author 2, C.D.; Author 3, E.F. Title of presentation. In Proceedings of the Name of the Conference, Location of Conference, Country, Date of Conference (Day Month Year); Abstract Number (optional), Pagination (optional).
+% Reference 7
+\bibitem[Author9(year)]{ref-thesis}
+Author 1, A.B. Title of Thesis. Level of Thesis, Degree-Granting University, Location of University, Date of Completion.
+\end{thebibliography}
+}
+
+% Chicago format (Used for journal: arts, genealogy, histories, humanities, laws, literature, religions, risks, socsci)
+\isChicagoStyle{%
+\begin{thebibliography}{999}
+% Reference 1
+\bibitem[Aranceta-Bartrina(1999a)]{ref-journal}
+Aranceta-Bartrina, Javier. 1999a. Title of the cited article. \textit{Journal Title} 6: 100--10.
+% Reference 2
+\bibitem[Aranceta-Bartrina(1999b)]{ref-book1}
+Aranceta-Bartrina, Javier. 1999b. Title of the chapter. In \textit{Book Title}, 2nd ed. Edited by Editor 1 and Editor 2. Publication place: Publisher, vol. 3, pp. 54–96.
+% Reference 3
+\bibitem[Baranwal and Munteanu {[1921]}(1955)]{ref-book2}
+Baranwal, Ajay K., and Costea Munteanu. 1955. \textit{Book Title}. Publication place: Publisher, pp. 154--96. First published 1921 (op-tional).
+% Reference 4
+\bibitem[Berry and Smith(1999)]{ref-thesis}
+Berry, Evan, and Amy M. Smith. 1999. Title of Thesis. Level of Thesis, Degree-Granting University, City, Country. Identifi-cation information (if available).
+% Reference 5
+\bibitem[Cojocaru et al.(1999)]{ref-unpublish}
+Cojocaru, Ludmila, Dragos Constatin Sanda, and Eun Kyeong Yun. 1999. Title of Unpublished Work. \textit{Journal Title}, phrase indicating stage of publication.
+% Reference 6
+\bibitem[Driver et al.(2000)]{ref-proceeding}
+Driver, John P., Steffen Rohrs, and Sean Meighoo. 2000. Title of Presentation. In \textit{Title of the Collected Work} (if available). Paper presented at Name of the Conference, Location of Conference, Date of Conference.
+% Reference 7
+\bibitem[Harwood(2008)]{ref-url}
+Harwood, John. 2008. Title of the cited article. Available online: URL (accessed on Day Month Year).
+\end{thebibliography}
+}{}
+
+% APA format (Used for journal: admsci, aieduc, behavsci, businesses, econometrics, economies, education, ejihpe, famsci, games, humans, ijcs, ijfs, investment, fclam, jintelligence, journalmedia, jrfm, jsam, languages, opermanag, peacestud, pmh, psycholint, publications, tourismhosp, youth)
+\isAPAStyle{%
+\begin{thebibliography}{999}
+% Reference 1
+\bibitem[\protect\citeauthoryear{Azikiwe \BBA\ Bello}{{2020a}}]{ref-journal}
+Azikiwe, H., \& Bello, A. (2020a). Title of the cited article. \textit{Journal Title}, \textit{Volume}(Issue), 
+Firstpage--Lastpage/Article Number.
+% Reference 2
+\bibitem[\protect\citeauthoryear{Azikiwe \BBA\ Bello}{{2020b}}]{ref-book1}
+Azikiwe, H., \& Bello, A. (2020b). \textit{Book title}. Publisher Name.
+% Reference 3
+\bibitem[Davison(1623/2019)]{ref-book2}
+Davison, T. E. (2019). Title of the book chapter. In A. A. Editor (Ed.), \textit{Title of the book: Subtitle} 
+(pp. Firstpage--Lastpage). Publisher Name. (Original work published 1623) (Optional).
+% Reference 4
+\bibitem[Fistek et al.(2017)]{ref-proceeding}
+Fistek, A., Jester, E., \& Sonnenberg, K. (2017, Month Day). Title of contribution [Type of contribution]. Conference Name, Conference City, Conference Country.
+% Reference 5
+\bibitem[Hutcheson(2012)]{ref-thesis}
+Hutcheson, V. H. (2012). \textit{Title of the thesis} [XX Thesis, Name of Institution Awarding the Degree].
+% Reference 6
+\bibitem[Lippincott \& Poindexter(2019)]{ref-unpublish}
+Lippincott, T., \& Poindexter, E. K. (2019). \textit{Title of the unpublished manuscript} [Unpublished manuscript/Manuscript in prepara-tion/Manuscript submitted for publication]. Department Name, Institution Name.
+% Reference 7
+\bibitem[Harwood(2008)]{ref-url}
+Harwood, J. (2008). \textit{Title of the cited article}. Available online: URL (accessed on Day Month Year).
+\end{thebibliography}
+}{}
+
+% If authors have biography, please use the format below
+%\section*{Short Biography of Authors}
+%\bio[example-image]{Firstname Lastname}{Biography of first author with a photo.}
+%\bio{Firstname Lastname}{Biography of second author without a photo.}
+
+% For the MDPI journals use author-date citation, please follow the formatting guidelines on http://www.mdpi.com/authors/references
+% To cite two works by the same author: \citeauthor{ref-journal-1a} (\citeyear{ref-journal-1a}, \citeyear{ref-journal-1b}). This produces: Whittaker (1967, 1975)
+% To cite two works by the same author with specific pages: \citeauthor{ref-journal-3a} (\citeyear{ref-journal-3a}, p. 328; \citeyear{ref-journal-3b}, p.475). This produces: Wong (1999, p. 328; 2000, p. 475)
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% for journal Sci
+%\reviewreports{\\
+%Reviewer 1 comments and authors’ response\\
+%Reviewer 2 comments and authors’ response\\
+%Reviewer 3 comments and authors’ response
+%}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\PublishersNote{}
+\end{adjustwidth}
+\end{document}
+
