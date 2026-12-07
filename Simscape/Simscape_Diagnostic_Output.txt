@@ -1,0 +1,270 @@
+
+===== LIBRARY: sm_lib =====
+
+===== LIBRARY: fl_lib =====
+
+
+========== Rigid Transform ==========
+
+BLOCK PATH: sm_lib/Frames and
+Transforms/Rigid
+Transform
+DIALOG PARAMETERS:
+  RotationMethod  | prompt: 
+  FollAlignAxisA  | prompt: 
+  BaseAlignAxisA  | prompt: 
+  FollAlignAxisB  | prompt: 
+  BaseAlignAxisB  | prompt: 
+  RotationStandardAxis  | prompt: 
+  RotationAngle  | prompt: 
+  RotationAngle_conf  | prompt: 
+  RotationAngleUnits  | prompt: 
+  RotationArbitraryAxis  | prompt: 
+  RotationArbitraryAxis_conf  | prompt: 
+  RotationSequenceAxes  | prompt: 
+  RotationSequence  | prompt: 
+  RotationSequenceAngles  | prompt: 
+  RotationSequenceAngles_conf  | prompt: 
+  RotationSequenceAnglesUnits  | prompt: 
+  RotationMatrix  | prompt: 
+  RotationMatrix_conf  | prompt: 
+  Quaternion  | prompt: 
+  Quaternion_conf  | prompt: 
+  TranslationMethod  | prompt: 
+  TranslationCartesianOffset  | prompt: 
+  TranslationCartesianOffset_conf  | prompt: 
+  TranslationCartesianOffsetUnits  | prompt: 
+  TranslationStandardAxis  | prompt: 
+  TranslationStandardOffset  | prompt: 
+  TranslationStandardOffset_conf  | prompt: 
+  TranslationStandardOffsetUnits  | prompt: 
+  TranslationROffset  | prompt: 
+  TranslationROffset_conf  | prompt: 
+  TranslationROffsetUnits  | prompt: 
+  TranslationThetaOffset  | prompt: 
+  TranslationThetaOffset_conf  | prompt: 
+  TranslationThetaOffsetUnits  | prompt: 
+  TranslationZOffset  | prompt: 
+  TranslationZOffset_conf  | prompt: 
+  TranslationZOffsetUnits  | prompt: 
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  LConn: 1 port(s)
+  RConn: 1 port(s)
+
+
+========== World Frame ==========
+
+BLOCK PATH: sm_lib/Frames and
+Transforms/World Frame
+DIALOG PARAMETERS:
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  RConn: 1 port(s)
+
+
+========== Mechanism Configuration ==========
+
+BLOCK PATH: sm_lib/Utilities/Mechanism
+Configuration
+DIALOG PARAMETERS:
+  UniformGravity  | prompt: 
+  GravityVector  | prompt: 
+  GravityVector_conf  | prompt: 
+  GravityVectorUnits  | prompt: 
+  LinearizationDelta  | prompt: 
+  JointModeTransitionNonlinearIterations  | prompt: 
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  RConn: 1 port(s)
+
+
+========== Weld Joint ==========
+
+BLOCK PATH: sm_lib/Joints/Weld Joint
+DIALOG PARAMETERS:
+  JointMode  | prompt: 
+  CompositeWrenchDir  | prompt: 
+  CompositeWrenchFrame  | prompt: 
+  SenseConstraintForce  | prompt: 
+  SenseConstraintTorque  | prompt: 
+  SenseTotalForce  | prompt: 
+  SenseTotalTorque  | prompt: 
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  LConn: 1 port(s)
+  RConn: 1 port(s)
+
+
+========== Revolute Joint ==========
+
+BLOCK PATH: sm_lib/Joints/Revolute Joint
+DIALOG PARAMETERS:
+  JointMode  | prompt: 
+  CompositeWrenchDir  | prompt: 
+  CompositeWrenchFrame  | prompt: 
+  SenseConstraintForce  | prompt: 
+  SenseConstraintTorque  | prompt: 
+  SenseTotalForce  | prompt: 
+  SenseTotalTorque  | prompt: 
+  PositionTargetSpecify  | prompt: 
+  PositionTargetPriority  | prompt: 
+  PositionTargetValue  | prompt: 
+  PositionTargetValue_conf  | prompt: 
+  PositionTargetValueUnits  | prompt: 
+  VelocityTargetSpecify  | prompt: 
+  VelocityTargetPriority  | prompt: 
+  VelocityTargetValue  | prompt: 
+  VelocityTargetValue_conf  | prompt: 
+  VelocityTargetValueUnits  | prompt: 
+  EquilibriumPosition  | prompt: 
+  EquilibriumPosition_conf  | prompt: 
+  EquilibriumPositionUnits  | prompt: 
+  SpringStiffness  | prompt: 
+  SpringStiffness_conf  | prompt: 
+  SpringStiffnessUnits  | prompt: 
+  DampingCoefficient  | prompt: 
+  DampingCoefficient_conf  | prompt: 
+  DampingCoefficientUnits  | prompt: 
+  LowerLimitSpecify  | prompt: 
+  LowerLimitBound  | prompt: 
+  LowerLimitBound_conf  | prompt: 
+  LowerLimitBoundUnits  | prompt: 
+  LowerLimitStiffness  | prompt: 
+  LowerLimitStiffness_conf  | prompt: 
+  LowerLimitStiffnessUnits  | prompt: 
+  LowerLimitDamping  | prompt: 
+  LowerLimitDamping_conf  | prompt: 
+  LowerLimitDampingUnits  | prompt: 
+  LowerLimitTransitionRegionWidth  | prompt: 
+  LowerLimitTransitionRegionWidth_conf  | prompt: 
+  LowerLimitTransitionRegionWidthUnits  | prompt: 
+  UpperLimitSpecify  | prompt: 
+  UpperLimitBound  | prompt: 
+  UpperLimitBound_conf  | prompt: 
+  UpperLimitBoundUnits  | prompt: 
+  UpperLimitStiffness  | prompt: 
+  UpperLimitStiffness_conf  | prompt: 
+  UpperLimitStiffnessUnits  | prompt: 
+  UpperLimitDamping  | prompt: 
+  UpperLimitDamping_conf  | prompt: 
+  UpperLimitDampingUnits  | prompt: 
+  UpperLimitTransitionRegionWidth  | prompt: 
+  UpperLimitTransitionRegionWidth_conf  | prompt: 
+  UpperLimitTransitionRegionWidthUnits  | prompt: 
+  TorqueActuationMode  | prompt: 
+  MotionActuationMode  | prompt: 
+  SensePosition  | prompt: 
+  SenseVelocity  | prompt: 
+  SenseAcceleration  | prompt: 
+  SenseTorqueForce  | prompt: 
+  SenseLowerLimitTorqueForce  | prompt: 
+  SenseUpperLimitTorqueForce  | prompt: 
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  LConn: 1 port(s)
+  RConn: 1 port(s)
+
+
+========== Brick Solid ==========
+
+BLOCK PATH: sm_lib/Body Elements/Brick Solid
+DIALOG PARAMETERS:
+  BrickDimensions  | prompt: 
+  BrickDimensions_conf  | prompt: 
+  BrickDimensionsUnits  | prompt: 
+  ExportEntireGeometry  | prompt: 
+  InertiaType  | prompt: 
+  BasedOnType  | prompt: 
+  Density  | prompt: 
+  Density_conf  | prompt: 
+  DensityUnits  | prompt: 
+  Mass  | prompt: 
+  Mass_conf  | prompt: 
+  MassUnits  | prompt: 
+  CenterOfMass  | prompt: 
+  CenterOfMass_conf  | prompt: 
+  CenterOfMassUnits  | prompt: 
+  MomentsOfInertia  | prompt: 
+  MomentsOfInertia_conf  | prompt: 
+  MomentsOfInertiaUnits  | prompt: 
+  ProductsOfInertia  | prompt: 
+  ProductsOfInertia_conf  | prompt: 
+  ProductsOfInertiaUnits  | prompt: 
+  GraphicType  | prompt: 
+  MarkerShape  | prompt: 
+  MarkerSize  | prompt: 
+  MarkerSize_conf  | prompt: 
+  GraphicVisPropType  | prompt: 
+  GraphicDiffuseColor  | prompt: 
+  GraphicDiffuseColor_conf  | prompt: 
+  GraphicOpacity  | prompt: 
+  GraphicOpacity_conf  | prompt: 
+  GraphicSpecularColor  | prompt: 
+  GraphicSpecularColor_conf  | prompt: 
+  GraphicAmbientColor  | prompt: 
+  GraphicAmbientColor_conf  | prompt: 
+  GraphicEmissiveColor  | prompt: 
+  GraphicEmissiveColor_conf  | prompt: 
+  GraphicShininess  | prompt: 
+  GraphicShininess_conf  | prompt: 
+  DoExposeReferenceFrame  | prompt: 
+  SerializedFrames  | prompt: 
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  RConn: 1 port(s)
+
+
+========== Cylindrical Solid ==========
+
+BLOCK PATH: sm_lib/Body Elements/Cylindrical Solid
+DIALOG PARAMETERS:
+  CylinderRadius  | prompt: 
+  CylinderRadius_conf  | prompt: 
+  CylinderRadiusUnits  | prompt: 
+  CylinderLength  | prompt: 
+  CylinderLength_conf  | prompt: 
+  CylinderLengthUnits  | prompt: 
+  ExportEntireGeometry  | prompt: 
+  InertiaType  | prompt: 
+  BasedOnType  | prompt: 
+  Density  | prompt: 
+  Density_conf  | prompt: 
+  DensityUnits  | prompt: 
+  Mass  | prompt: 
+  Mass_conf  | prompt: 
+  MassUnits  | prompt: 
+  CenterOfMass  | prompt: 
+  CenterOfMass_conf  | prompt: 
+  CenterOfMassUnits  | prompt: 
+  MomentsOfInertia  | prompt: 
+  MomentsOfInertia_conf  | prompt: 
+  MomentsOfInertiaUnits  | prompt: 
+  ProductsOfInertia  | prompt: 
+  ProductsOfInertia_conf  | prompt: 
+  ProductsOfInertiaUnits  | prompt: 
+  GraphicType  | prompt: 
+  MarkerShape  | prompt: 
+  MarkerSize  | prompt: 
+  MarkerSize_conf  | prompt: 
+  GraphicVisPropType  | prompt: 
+  GraphicDiffuseColor  | prompt: 
+  GraphicDiffuseColor_conf  | prompt: 
+  GraphicOpacity  | prompt: 
+  GraphicOpacity_conf  | prompt: 
+  GraphicSpecularColor  | prompt: 
+  GraphicSpecularColor_conf  | prompt: 
+  GraphicAmbientColor  | prompt: 
+  GraphicAmbientColor_conf  | prompt: 
+  GraphicEmissiveColor  | prompt: 
+  GraphicEmissiveColor_conf  | prompt: 
+  GraphicShininess  | prompt: 
+  GraphicShininess_conf  | prompt: 
+  DoExposeReferenceFrame  | prompt: 
+  SerializedFrames  | prompt: 
+  BlockFunction  | prompt: 
+PORT HANDLE GROUPS:
+  RConn: 1 port(s)
+
+
+===== END DIAGNOSTIC =====
