@@ -39,6 +39,8 @@ from matplotlib import patheffects  # noqa: F401  (disiapkan bila ingin efek tam
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
 from matplotlib.figure import Figure
 from scipy.ndimage import gaussian_filter1d, maximum_filter1d, minimum_filter1d
+from simscape_gui_bridge import run_simscape_job
+from conveyor_3d_view import Conveyor3DView
 
 try:
     from conveyor_model import CONFIGS, SCENARIOS, Params, metrics, simulate
@@ -971,6 +973,11 @@ class App(tk.Tk):
         ttk.Button(bf2, text="Ekspor CSV", command=self.export_csv).pack(side=tk.LEFT, expand=True, fill=tk.X)
         ttk.Button(bf2, text="Ekspor metrik", command=self.export_metrics).pack(
             side=tk.LEFT, expand=True, fill=tk.X, padx=(6, 0))
+        self.simscape_btn = ttk.Button(
+            ctl, text="Verify with Simscape plant (MATLAB R2026b)",
+            command=self.run_simscape)
+        self.simscape_btn.grid(row=7, column=0, columnspan=2, sticky="ew",
+                               padx=6, pady=(0, 8))
         ctl.columnconfigure(1, weight=1)
 
         # --- parameter (scrollable)
@@ -1033,6 +1040,10 @@ class App(tk.Tk):
         self.tree.tag_configure("even", background=THEME["panel2"])
         self.metric_note = ttk.Label(mf, text="", style="Muted.TLabel")
         self.metric_note.pack(anchor="w", padx=10, pady=(0, 8))
+
+        vf = ttk.Frame(self.nb)
+        self.nb.add(vf, text="Animasi 3D")
+        self.view3d = Conveyor3DView(vf)
 
         inf = ttk.Frame(self.nb)
         self.nb.add(inf, text="Parameter turunan")
@@ -1165,6 +1176,16 @@ class App(tk.Tk):
                     self.last = payload
                     self.update_results(*payload)
                     return
+                elif kind == "simscape_done":
+                    self._finish()
+                    self.status.set("Simscape selesai · hasil CSV tersedia.")
+                    self.show_simscape_results(payload)
+                    return
+                elif kind == "simscape_error":
+                    self._finish()
+                    self.status.set("Simscape gagal.")
+                    messagebox.showerror("Kesalahan Simscape", payload[-5000:])
+                    return
                 elif kind == "error":
                     self._finish()
                     self.status.set("Simulasi gagal.")
@@ -1174,14 +1195,67 @@ class App(tk.Tk):
             pass
         self.after(100, self._poll)
 
+    def run_simscape(self):
+        if self.running:
+            return
+        try:
+            P = self.read_params()
+        except Exception as exc:
+            messagebox.showerror("Parameter", str(exc))
+            return
+        cfgs = [k for k, v in self.cfg_vars.items() if v.get()]
+        self.running = True
+        self.header.busy = True
+        self.run_btn.state(["disabled"])
+        self.simscape_btn.state(["disabled"])
+        self.pb.start(12)
+        self.status.set("Menjalankan Python lalu plant Simscape di MATLAB…")
+        threading.Thread(target=self._simscape_worker,
+                         args=(P, self.scenario_id(), cfgs), daemon=True).start()
+        self.after(100, self._poll)
+
+    def _simscape_worker(self, P, scen, cfgs):
+        try:
+            paths = run_simscape_job(Path(__file__).resolve().parent, P, scen, cfgs)
+            self.queue.put(("simscape_done", paths))
+        except Exception:
+            self.queue.put(("simscape_error", traceback.format_exc()))
+
+    def show_simscape_results(self, paths):
+        try:
+            win = tk.Toplevel(self)
+            win.title("Python vs Simscape (torque replay)")
+            win.geometry("1000x700")
+            fig = Figure(figsize=(9, 6), dpi=100, constrained_layout=True)
+            axes = fig.subplots(len(paths), 1, sharex=True, squeeze=False)[:, 0]
+            for ax, (cfg, path) in zip(axes, paths.items()):
+                d = np.genfromtxt(path, delimiter=",", names=True)
+                err = np.abs(d["simscape_rad_s"] - d["python_rad_s"])
+                ax.plot(d["time_s"], d["python_rad_s"], label="Python", lw=1)
+                ax.plot(d["time_s"], d["simscape_rad_s"], "--", label="Simscape", lw=1)
+                ax.set_title(f"Config {cfg}: max difference {np.nanmax(err):.4f} rad/s")
+                ax.set_ylabel("sprocket (rad/s)")
+                ax.grid(True, alpha=0.35)
+            axes[0].legend()
+            axes[-1].set_xlabel("Time (s)")
+            canvas = FigureCanvasTkAgg(fig, master=win)
+            canvas.draw()
+            canvas.get_tk_widget().pack(fill=tk.BOTH, expand=True)
+        except Exception as exc:
+            messagebox.showerror("Simscape results", f"Could not display results:\n{exc}")
+
     def _finish(self):
         self.running = False
         self.header.busy = False
         self.pb.stop()
         self.run_btn.state(["!disabled"])
+        if hasattr(self, "simscape_btn"):
+            self.simscape_btn.state(["!disabled"])
 
     # ----------------------------------------------------------------- hasil
     def update_results(self, P, sc, results):
+        if results:
+            self.view3d.set_data(P, results)
         for tab in self.plot_tabs:
             tab.draw(results, sc)
         self.gp_tab.set_results(results, sc)

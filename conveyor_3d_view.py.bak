@@ -1,0 +1,164 @@
+from __future__ import annotations
+
+import numpy as np
+import tkinter as tk
+from tkinter import ttk
+from matplotlib.figure import Figure
+from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
+from mpl_toolkits.mplot3d import Axes3D  # noqa: F401
+
+
+class Conveyor3DView:
+    """Embedded 3D kinematic replay driven by the conveyor model time series.
+
+    This is a Python-rendered visualization, not a replacement for Simscape
+    Multibody contact/constraint solving. The supplied Simscape 3D builder is
+    retained under Simscape/3D for model construction and Mechanics Explorer.
+    """
+
+    def __init__(self, parent):
+        self.parent = parent
+        self.t = None
+        self.angle = None
+        self.frame = 0
+        self.playing = False
+        self.after_id = None
+        self.radius = 0.22
+        self.length = 2.8
+        self.n_bars = 24
+
+        top = ttk.Frame(parent)
+        top.pack(fill=tk.X, padx=8, pady=6)
+        self.status = tk.StringVar(value="Jalankan simulasi untuk memuat animasi 3D.")
+        ttk.Label(top, textvariable=self.status).pack(side=tk.LEFT, padx=(0, 12))
+        self.play_btn = ttk.Button(top, text="▶ Play", command=self.toggle)
+        self.play_btn.pack(side=tk.RIGHT)
+        self.fig = Figure(figsize=(9, 6), dpi=100, constrained_layout=True)
+        self.ax = self.fig.add_subplot(111, projection="3d")
+        self.canvas = FigureCanvasTkAgg(self.fig, master=parent)
+        self.canvas.get_tk_widget().pack(fill=tk.BOTH, expand=True)
+        self._draw_static()
+
+    def _path(self, s):
+        r, L = self.radius, self.length
+        per = 2 * L + 2 * np.pi * r
+        s = np.mod(s, per)
+        x = np.empty_like(s, dtype=float)
+        y = np.empty_like(s, dtype=float)
+        a = s < L
+        x[a], y[a] = L - s[a], r
+        b = (s >= L) & (s < L + np.pi*r)
+        ang = np.pi/2 + (s[b] - L)/r
+        x[b], y[b] = r*np.cos(ang), r*np.sin(ang)
+        c = (s >= L + np.pi*r) & (s < 2*L + np.pi*r)
+        x[c], y[c] = s[c] - (L + np.pi*r), -r
+        d = ~(a | b | c)
+        ang = -np.pi/2 + (s[d] - (2*L + np.pi*r))/r
+        x[d], y[d] = L + r*np.cos(ang), r*np.sin(ang)
+        return x, y
+
+    def _draw_static(self):
+        ax = self.ax
+        ax.clear()
+        r, L = self.radius, self.length
+        s = np.linspace(0, 2*L + 2*np.pi*r, 360)
+        x, y = self._path(s)
+        ax.plot(x, y, np.zeros_like(x), color="#8b93bd", lw=2.0, alpha=.9)
+        ax.plot(x, y, np.full_like(x, .48), color="#8b93bd", lw=1.0, alpha=.35)
+        for cx in (0, L):
+            a = np.linspace(0, 2*np.pi, 100)
+            ax.plot(cx + r*np.cos(a), r*np.sin(a), np.zeros_like(a),
+                    color="#fbbf24", lw=2.5)
+            ax.plot(cx + r*np.cos(a), r*np.sin(a), np.full_like(a, .48),
+                    color="#fbbf24", lw=1.0, alpha=.5)
+        # Simplified motor + two-stage planetary gearbox housing.
+        ax.plot([-1.05, -.55], [0, 0], [0, 0], color="#38bdf8", lw=13,
+                solid_capstyle="round", alpha=.8)
+        for cx, rr, col in [(-.42, .18, "#fbbf24"), (-.12, .15, "#fb923c")]:
+            a = np.linspace(0, 2*np.pi, 80)
+            ax.plot(cx + rr*np.cos(a), rr*np.sin(a), np.zeros_like(a),
+                    color=col, lw=3)
+        ax.set_title("Conveyor drivetrain · embedded 3D kinematic replay")
+        ax.set_xlabel("Arah konveyor (m)")
+        ax.set_ylabel("Lintasan rantai (m)")
+        ax.set_zlabel("Lebar (m)")
+        ax.set_xlim(-1.35, L + .45)
+        ax.set_ylim(-.85, .85)
+        ax.set_zlim(-.45, .85)
+        ax.view_init(elev=24, azim=-58)
+        ax.set_box_aspect((L + 1.8, 1.7, 1.2))
+        ax.grid(True, alpha=.2)
+        self.bars = []
+        for _ in range(self.n_bars):
+            ln, = ax.plot([], [], [], color="#22d3ee", lw=3, alpha=.95)
+            self.bars.append(ln)
+        self.marker, = ax.plot([], [], [], marker="o", color="#4ade80",
+                               markersize=7, linestyle="None")
+        self.canvas.draw_idle()
+
+    def set_data(self, P, out):
+        self.stop()
+        t = np.asarray(out.get("t", []), dtype=float)
+        w = np.asarray(out.get("w_sprocket", []), dtype=float)
+        if t.size < 2 or w.size != t.size:
+            self.status.set("Data sudut sproket tidak tersedia pada hasil simulasi.")
+            return
+        self.radius = max(float(getattr(P, "Rp", .22)), .03)
+        self.length = max(2.8, 8.0*self.radius)
+        self.t = t
+        dt = np.diff(t)
+        self.angle = np.concatenate(([0.0], np.cumsum((w[:-1] + w[1:]) * .5 * dt)))
+        self.frame = 0
+        self._draw_static()
+        self.status.set(f"Siap · {len(t)} sampel · durasi {t[-1]:.2f} s")
+        self._render_frame()
+        self.play()
+
+    def _render_frame(self):
+        if self.t is None:
+            return
+        idx = min(self.frame, len(self.t)-1)
+        per = 2*self.length + 2*np.pi*self.radius
+        base = self.angle[idx] * self.radius
+        for i, ln in enumerate(self.bars):
+            s = base + i*per/self.n_bars
+            x, y = self._path(np.array([s]))
+            ln.set_data_3d([x[0], x[0]], [y[0], y[0]], [-.28, .28])
+        x, y = self._path(np.array([base]))
+        self.marker.set_data_3d([x[0]], [y[0]], [.05])
+        self.status.set(f"Animasi 3D · t = {self.t[idx]:.2f} / {self.t[-1]:.2f} s")
+        self.canvas.draw_idle()
+
+    def _tick(self):
+        if not self.playing or self.t is None:
+            return
+        step = max(1, len(self.t)//500)
+        self.frame += step
+        if self.frame >= len(self.t):
+            self.frame = 0
+        self._render_frame()
+        self.after_id = self.parent.after(35, self._tick)
+
+    def play(self):
+        if self.t is None or self.playing:
+            return
+        self.playing = True
+        self.play_btn.configure(text="Ⅱ Pause")
+        self._tick()
+
+    def stop(self):
+        self.playing = False
+        if self.after_id is not None:
+            try:
+                self.parent.after_cancel(self.after_id)
+            except tk.TclError:
+                pass
+            self.after_id = None
+        if hasattr(self, "play_btn"):
+            self.play_btn.configure(text="▶ Play")
+
+    def toggle(self):
+        if self.playing:
+            self.stop()
+        else:
+            self.play()

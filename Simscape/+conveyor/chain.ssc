@@ -1,0 +1,43 @@
+component chain
+inputs
+    dF = {0, '1'}; % dF:left
+end
+nodes
+    R = foundation.mechanical.rotational.rotational; % R:right
+end
+parameters
+    ws_init = {0, 'rad/s'};
+    u_init = {[0 0 0 0 0 0], 'm'};
+    v_init = {[0 0 0 0 0 0], 'm/s'};
+    m = {3131.33, 'kg'};        % (chain + material)/6
+    k = {1.2e7, 'N/m'};
+    c = {31013, 'N*s/m'};
+    F0 = {46085.94, 'N'};
+    Rp = {0.164627, 'm'};
+    vs = {0.01, 'm/s'};
+    v0 = {0.05, 'm/s'};
+end
+variables
+    ws = {value = ws_init, priority = priority.high};
+    th = {value = {0, 'rad'}, priority = priority.high};
+    u = {value = u_init, priority = priority.high};
+    v = {value = v_init, priority = priority.high};
+end
+variables (Access = private)
+    t = {0, 'N*m'};
+end
+branches
+    t : R.t -> *;
+end
+intermediates
+    Tn = k*([Rp*th, u(1:5)] - u) + c*([Rp*R.w, v(1:5)] - v);
+    f = F0/6*(1 + dF)*tanh(v/vs).*(1 + 0.3*exp(-abs(v)/v0));
+end
+equations
+    ws == R.w;
+    th.der == R.w;
+    u.der == v;
+    m*v.der == Tn - [Tn(2:6), {0, 'N'}] - f;
+    t == Rp*Tn(1);
+end
+end

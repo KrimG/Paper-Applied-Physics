@@ -1,0 +1,37 @@
+component limiter
+nodes
+    R = foundation.mechanical.rotational.rotational; % R:left
+    C = foundation.mechanical.rotational.rotational; % C:right
+end
+parameters
+    phi_init = {0, 'rad'};
+    k = {1.5e7, 'N*m/rad'};
+    c = {4e4, 'N*m*s/rad'};
+    Tlim = {15592.9, 'N*m'};
+end
+variables
+    t = {0, 'N*m'};
+    phi = {value = phi_init, priority = priority.high};
+    w = {0, 'rad/s'};
+end
+branches
+    t : R.t -> C.t;
+end
+equations
+    w == R.w - C.w;
+    if phi >= Tlim/k && w > 0
+        phi.der == {0, 'rad/s'};
+    elseif phi <= -Tlim/k && w < 0
+        phi.der == {0, 'rad/s'};
+    else
+        phi.der == w;
+    end
+    if k*phi + c*w > Tlim
+        t == Tlim;
+    elseif k*phi + c*w < -Tlim
+        t == -Tlim;
+    else
+        t == k*phi + c*w;
+    end
+end
+end
